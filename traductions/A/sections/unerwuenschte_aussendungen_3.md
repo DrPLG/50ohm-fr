@@ -5,7 +5,7 @@ La question d'examen suivante en donne un exemple : lorsqu'un amplificateur est 
 [question:AJ207]
 
 <margin>
-[picture:868:a_harmonische: Harmoniques supérieures (OW), harmoniques (Harm.) et émissions parasites (NA)]
+[picture:868:a_harmonische: Harmoniques supérieures (HS), harmoniques (harm.) et émissions parasites (NA)]
 </margin>
 
 ---

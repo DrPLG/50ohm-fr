@@ -17,6 +17,41 @@ branche `version-a.4`.
 
 - `compiler.bat` et `fenetre_compilation.py` : étiquette de version `a.4`.
 
+#### Corrigé — A, abréviation allemande « OW » dans deux dessins forkés (28/11/2026)
+
+- Dessins **868** (`unerwuenschte_aussendungen_3`) et **869**
+  (`nicht_sinus_signale`), forkés le 15/08/2026 : les étiquettes gardaient
+  « OW » (*Oberwelle*) et « Harm. ». Remplacées par « HS » (harmonique
+  supérieure, féminin comme dans le texte du livre A) et « harm. *n* » ;
+  légende du 868 alignée (« (HS), harmoniques (harm.) »). Relevé en
+  rédigeant le HAREC.
+- Dessins compilés seuls sans erreur ; `verifier_traduction.py` rc=0 sur
+  la section, `verifier_amont.py` rc=0 (675 éléments), `sonde_dessins.py`
+  rc=0 — **qui rendait déjà 0 avant** : sa liste ne connaît pas « OW ».
+- **Livre A et NEA non recompilés.**
+
+#### Corrigé — E et N, « OW » et indice `f_T` dans trois dessins forkés (28/11/2026)
+
+- Dessin **1008** (E, `unerwuenschte_aussendungen_2`, repris par le HAREC
+  en I.3) : « Harmoniques (OW) » et « 1. OW » à « 4. OW » deviennent
+  « Harmoniques supérieures (HS) » et « HS 1 » à « HS 4 », comme dans le
+  868 de A ; légende de la section alignée.
+- Dessins **743** (N et E, fichiers identiques) et **1056** (E) : la
+  porteuse notée `f_T` (*Träger*) devient `f_p`, notation de A
+  (`am_2`) et du HAREC. 8 occurrences, aucun texte n'y renvoyait.
+- Dessins compilés seuls sans erreur ; `verifier_traduction.py` rc=0 sur
+  E/`unerwuenschte_aussendungen_2`, `verifier_amont.py` rc=0 (675),
+  `sonde_dessins.py` rc=0. Plus aucun « OW » ni `f_T` dans les dessins
+  forkés. **Livres N, E, NEA et HAREC non recompilés.**
+
+#### Connu — défauts voisins encore présents (28/11/2026)
+
+- Dessins **868** (A) et **1008** (E) : « NA » (*Nebenaussendungen*,
+  émissions parasites), laissé en attendant un choix d'abréviation
+  française.
+- `U_\text{NF}` dans les dessins **amont** 827 et 910 (E, non forkés) ;
+  `\Delta f_{\textrm{T}}` dans le **texte** de E/`fm_2` (règle de Carson).
+
 #### Corrigé — N, encart « Écoute libre, mais secret des correspondances » (30/10/2026)
 
 - `fernmeldegeheimnis_abhoerverbot` : l'exclusion des bandes d'amateur,
