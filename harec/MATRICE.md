@@ -159,6 +159,51 @@ Les questions de technique peuvent être adaptées du catalogue allemand
 
 ## 8. Points à arbitrer
 
+> **28/11/2026 — II.1 Électricité, électromagnétisme et radioélectricité
+> rédigé** (« le chapitre suivant », ordre du programme). 17 sections,
+> ≈ 5 600 mots (8 100 visés), 20 figures (24 visées), 9 tableaux, encadrés
+> « méthode » sur chaque calcul d'examen. Rubriques 1.1 à 1.10 de
+> l'annexe, condensées des traductions N, E et A (45 sections, ≈ 25 000
+> mots). Renvois plutôt que répétitions : adaptation et rendement (I.3),
+> PEP (I.3), polarisation (I.4), classes d'émission et plafonds de largeur
+> de bande (I.2). Gammes de fréquences reprises du numéro 2.1 du RR 2024.
+> **Ajouts de connaissance générale, à faire relire par Sylvain F6DBI :**
+> résistivité et résistance d'un fil, blindages électrique et magnétique,
+> valeur moyenne d'une alternance ($2\hat{U}/\pi$), indice de modulation
+> FM, démodulation numérique (une phrase).
+> **Dessins écartés, et pourquoi :** 827 et 910 portent `U_NF`
+> (*Niederfrequenz*), 476 et 743 `f_T` (*Träger*) ; 869, **pourtant forké
+> en A**, gardait « OW » (*Oberwelle*) — corrigé le même jour dans A
+> (CHANGELOG), mais toujours écarté ici ; 847 (spectre) illisible en A5.
+> **Erreur de ma part :** le 1056, pris pour la BLU à la place du 743,
+> porte lui aussi « $f_\mathrm{T} = \qty{7,100}{\mega\hertz}$ » ; il est
+> dans le livre compilé. Le 1008 de I.3 portait « OW ». **Les deux sont
+> corrigés à la source le même jour** (`f_p`, « HS », CHANGELOG) ; le PDF
+> HAREC du 28/11 les montre encore, jusqu'à la prochaine compilation. Gardés malgré un indice
+> d'origine allemande : 1018 (`U_q`, `U_k`, expliqués dans le texte) et 834
+> (`U_ss`, « on écrit aussi $U_\mathrm{cc}$ »).
+> **Défaut amont repéré :** A/`nicht_sinus_signale` dit que la dent de scie
+> contient « principalement des harmoniques de rang pair » ; elle les
+> contient tous. Le texte HAREC dit juste ; entrée à ouvrir dans
+> `docs/defauts-amont.md` si Pierre le veut.
+> **Document réduit** : 24 pages (28 prévues), 0 erreur, 0 caractère
+> manquant, 0 « ?? », 21 figures sur 21 sans coupure, 0 pixel coloré. Tableau
+> comparatif des modulations ramené de 4 à 3 colonnes (40 pt de
+> débordement). Restent 2 débordements de 2 et 8 pt **dans le dessin amont
+> 834** (étiquettes plus larges que leur boîte, invisibles). Dessin 847
+> retiré ensuite : 20 figures. *Piège vu :* dans un document réduit, les
+> légendes des notes de marge sortent en « Abb. » ; le livre complet en a
+> 0 (80 « Fig. ») — artefact du préambule réduit, sans effet.
+> **Compilé le 28/11/2026** (accord de Pierre), v0.40, 4 min 14 :
+> **126 pages** (98 avant). Le sommaire gagne deux pages et décale tout :
+> I.1 pp. 7-18, I.2 pp. 19-35, I.3 pp. 37-48, I.4 pp. 49-70, I.5 pp. 71-77,
+> **II.1 pp. 79-101** (23 pages pour 28 prévues), II.6 pp. 103-122, index
+> p. 123. 0 erreur, 0 caractère manquant, 0 référence indéfinie, 0 « ?? »,
+> 0 « Abb. », 71 figures sur 71 sans coupure, 0 pixel coloré. Débordements :
+> les deux connus du dessin 834, 0,25 et 0,46 pt dans le texte, et 0,34 pt
+> sur deux numéros de page à trois chiffres du sommaire. PDF compressé :
+> 916 Ko. **126 % 4 = 2.**
+
 > **21/11/2026 — I.1 Réglementation internationale rédigé** (choix de
 > Pierre). 6 sections, ≈ 3 300 mots (3 500 visés), 2 figures (cartes 658
 > des Régions et 656 des préfixes, cette dernière non forkée : elle ne porte

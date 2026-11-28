@@ -78,7 +78,30 @@
     {"ident": "harec_alphabet", "title": "La table d'épellation"}
    ]
   },
-  {"ident": "harec_II1", "title": "Électricité, électromagnétisme et radioélectricité", "abstract": "", "sections": []},
+  {
+   "ident": "harec_II1",
+   "title": "Électricité, électromagnétisme et radioélectricité",
+   "abstract": "Conducteurs, tension, courant et loi d'Ohm ; énergie, accumulateurs et générateurs ; champs électrique et magnétique, ondes radio ; signaux sinusoïdaux et non sinusoïdaux, valeurs efficaces et puissance ; modulations d'amplitude, de fréquence et de phase ; traitement numérique du signal.",
+   "sections": [
+    {"ident": "harec_conducteurs_isolants", "title": "Conducteurs, isolants et semi-conducteurs"},
+    {"ident": "harec_tension_courant", "title": "Tension, courant et circuit"},
+    {"ident": "harec_loi_ohm", "title": "Résistance, loi d'Ohm et puissance"},
+    {"ident": "harec_energie_batteries", "title": "Énergie, piles et accumulateurs"},
+    {"ident": "harec_generateurs", "title": "Générateurs et résistance interne"},
+    {"ident": "harec_champ_electrique", "title": "Le champ électrique"},
+    {"ident": "harec_champ_magnetique", "title": "Le champ magnétique"},
+    {"ident": "harec_ondes_radio", "title": "Ondes radio, fréquence et longueur d'onde"},
+    {"ident": "harec_sinusoide", "title": "Le signal sinusoïdal"},
+    {"ident": "harec_valeurs_efficaces", "title": "Valeurs de crête, efficace et moyenne, puissance"},
+    {"ident": "harec_dephasage", "title": "Phase et déphasage"},
+    {"ident": "harec_signaux_non_sinusoidaux", "title": "Signaux non sinusoïdaux et harmoniques"},
+    {"ident": "harec_modulation_am", "title": "Porteuse et modulation d'amplitude"},
+    {"ident": "harec_blu", "title": "La bande latérale unique"},
+    {"ident": "harec_fm_pm", "title": "Modulations de fréquence et de phase"},
+    {"ident": "harec_largeur_bande", "title": "Largeur de bande"},
+    {"ident": "harec_numerique", "title": "Traitement numérique du signal"}
+   ]
+  },
   {"ident": "harec_II2", "title": "Composants", "abstract": "", "sections": []},
   {"ident": "harec_II3", "title": "Circuits", "abstract": "", "sections": []},
   {"ident": "harec_II4", "title": "Récepteurs", "abstract": "", "sections": []},
