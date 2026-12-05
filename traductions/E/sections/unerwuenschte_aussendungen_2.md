@@ -1,7 +1,7 @@
 En classe N, nous avons déjà fait connaissance avec les émissions non désirées. De telles émissions doivent absolument être évitées, ce qui peut être obtenu par diverses mesures techniques — nous les approfondissons dans cette leçon. Les émissions non désirées des émetteurs radio résultent souvent d'*harmoniques* (Oberwellen), c'est-à-dire de multiples entiers de la fréquence fondamentale, ainsi que d'*émissions parasites* (Nebenaussendungen), comme le montre la figure [ref:e_unerwuenschte_aussendungen_uebersicht]. Nous nous occupons d'abord des harmoniques, car elles peuvent gêner ou perturber d'autres services radio. On parle de perturbation lorsqu'une station radioamateur rayonne des composantes de fréquence non désirées avec une intensité telle que les valeurs limites admissibles sont dépassées. Un exemple typique est l'émission d'une harmonique d'un émetteur-récepteur dans la bande de radiodiffusion VHF, comme le montre la figure [ref:e_unerwuenschte_aussendungen_oberwelle]. Ici, le quadruple de la fréquence fondamentale ($\qty{145,9}{\mega\hertz}\cdot 4 = \qty{583,6}{\mega\hertz}$) conduit à une perturbation. Nous examinerons les émissions parasites à la fin de cette leçon.
 
 <margin>
-[picture:1008:e_unerwuenschte_aussendungen_uebersicht:Émissions non désirées — harmoniques supérieures (HS) et émissions parasites (NA)]
+[picture:1008:e_unerwuenschte_aussendungen_uebersicht:Émissions non désirées — harmoniques supérieures (HS) et émissions parasites (EP)]
 </margin>
 
 <margin>

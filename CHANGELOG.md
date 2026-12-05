@@ -44,11 +44,18 @@ branche `version-a.4`.
   `sonde_dessins.py` rc=0. Plus aucun « OW » ni `f_T` dans les dessins
   forkés. **Livres N, E, NEA et HAREC non recompilés.**
 
+#### Corrigé — A et E, abréviation « NA » (05/12/2026)
+
+- Dessins **868** (A) et **1008** (E) : « NA » (*Nebenaussendungen*)
+  devient « **EP** », les légendes disant déjà « émissions parasites » ;
+  légendes de `unerwuenschte_aussendungen_3` (A) et
+  `unerwuenschte_aussendungen_2` (E) alignées. Dessins compilés seuls sans
+  erreur ; `verifier_traduction.py` rc=0 sur les deux sections,
+  `verifier_amont.py` rc=0 (675), `sonde_dessins.py` rc=0. **Livres non
+  recompilés.**
+
 #### Connu — défauts voisins encore présents (28/11/2026)
 
-- Dessins **868** (A) et **1008** (E) : « NA » (*Nebenaussendungen*,
-  émissions parasites), laissé en attendant un choix d'abréviation
-  française.
 - `U_\text{NF}` dans les dessins **amont** 827 et 910 (E, non forkés) ;
   `\Delta f_{\textrm{T}}` dans le **texte** de E/`fm_2` (règle de Carson).
 
