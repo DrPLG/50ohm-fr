@@ -159,6 +159,38 @@ Les questions de technique peuvent être adaptées du catalogue allemand
 
 ## 8. Points à arbitrer
 
+> **05/12/2026 — II.2 Composants rédigé** (« le chapitre suivant »).
+> 13 sections, ≈ 4 700 mots (8 100 visés), 19 figures (24 visées),
+> 8 tableaux. Rubriques 2.1 à 2.7, condensées de 20 sections N, E et A
+> (≈ 16 300 mots). Associations de composants, filtres, redressement et
+> montages amplificateurs détaillés laissés à II.3 (tableau de synthèse des
+> trois montages seulement). Résistivité déjà en II.1.
+> **Écrit à neuf, à faire relire par Sylvain F6DBI :** le tube électronique
+> (diode, triode, tétrode, pentode, haute tension), les portes logiques et
+> leurs tables de vérité, le montage base commune, la constante de temps
+> $RC$, le code R des CMS, le potentiomètre, fil de Litz.
+> **Point de doctrine :** le tableau amont (A/`emitterschaltung`) donne une
+> impédance d'entrée « élevée » au montage émetteur commun ; j'ai écrit
+> « moyenne », valeur des manuels français. À trancher.
+> **Défaut amont repéré :** E/`kondensator_1` donne
+> $\varepsilon_0 = \num{0,855e-11}$ ; la valeur est $\num{0,885e-11}$
+> ($\qty{8,85e-12}{\farad\per\meter}$). Le HAREC dit juste ; entrée à
+> ouvrir dans `docs/defauts-amont.md` si Pierre le veut.
+> **Document réduit** : 19 pages (28 prévues), 0 erreur, 0 caractère
+> manquant, 0 « ?? », 19 figures sur 19 sans coupure, 0 pixel coloré,
+> 1 débordement de 0,47 pt. 1 faux positif d'unité corrigé (« fort au début,
+> s'annule » lu en secondes). Dessin 1075 (les FET) petit mais lisible.
+> **Compilé le 05/12/2026** (accord de Pierre), v0.40, 4 min 43 :
+> **146 pages** (126 avant). I.1 pp. 7-18, I.2 pp. 19-35, I.3 pp. 37-48,
+> I.4 pp. 49-70, I.5 pp. 71-77, II.1 pp. 79-101, **II.2 pp. 103-121**
+> (19 pages pour 28 prévues), II.6 pp. 123-142, index p. 143. 0 erreur,
+> 0 caractère manquant, 0 référence indéfinie, 0 « ?? », 0 « Abb. »,
+> 90 figures sur 90 sans coupure, 0 pixel coloré. Débordements : ceux déjà
+> connus, plus 0,47 pt dans `harec_transistor_fet`. Les dessins 1008, 1056
+> (`f_p`, « HS », « EP ») sortent désormais corrigés. **146 % 4 = 2.**
+> **Même jour, dessins 868 (A) et 1008 (E) :** « NA » devient « EP »
+> (émissions parasites), légendes alignées — CHANGELOG.
+
 > **28/11/2026 — II.1 Électricité, électromagnétisme et radioélectricité
 > rédigé** (« le chapitre suivant », ordre du programme). 17 sections,
 > ≈ 5 600 mots (8 100 visés), 20 figures (24 visées), 9 tableaux, encadrés

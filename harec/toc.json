@@ -102,7 +102,26 @@
     {"ident": "harec_numerique", "title": "Traitement numérique du signal"}
    ]
   },
-  {"ident": "harec_II2", "title": "Composants", "abstract": "", "sections": []},
+  {
+   "ident": "harec_II2",
+   "title": "Composants",
+   "abstract": "Résistances, condensateurs et bobines, en continu et en alternatif ; transformateur ; diodes ; transistors bipolaires et à effet de champ ; tube électronique ; circuits numériques simples.",
+   "sections": [
+    {"ident": "harec_resistances", "title": "Les résistances"},
+    {"ident": "harec_resistances_variables", "title": "Thermistances et résistances variables"},
+    {"ident": "harec_condensateur", "title": "Le condensateur"},
+    {"ident": "harec_condensateur_alternatif", "title": "Le condensateur en alternatif"},
+    {"ident": "harec_bobine", "title": "La bobine"},
+    {"ident": "harec_bobine_alternatif", "title": "La bobine en alternatif, impédance"},
+    {"ident": "harec_transformateur", "title": "Le transformateur"},
+    {"ident": "harec_diode", "title": "La diode"},
+    {"ident": "harec_diodes_speciales", "title": "Zener, DEL, varicap et optocoupleur"},
+    {"ident": "harec_transistor_bipolaire", "title": "Le transistor bipolaire"},
+    {"ident": "harec_transistor_fet", "title": "Le transistor à effet de champ, les trois montages"},
+    {"ident": "harec_tube", "title": "Le tube électronique"},
+    {"ident": "harec_logique", "title": "Binaire, portes logiques et circuits intégrés"}
+   ]
+  },
   {"ident": "harec_II3", "title": "Circuits", "abstract": "", "sections": []},
   {"ident": "harec_II4", "title": "Récepteurs", "abstract": "", "sections": []},
   {"ident": "harec_II5", "title": "Émetteurs", "abstract": "", "sections": []},
