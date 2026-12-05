@@ -54,8 +54,26 @@ branche `version-a.4`.
   `verifier_amont.py` rc=0 (675), `sonde_dessins.py` rc=0. **Livres non
   recompilés.**
 
+#### Corrigé — N, carte des Régions de l'UIT illisible en noir et blanc (05/12/2026)
+
+- Dessin **658** (N, `itu_regionen`, repris par le HAREC en I.1, fig. 1.2) :
+  en gris, le rouge de la Région 1 et le vert de la Région 2 donnaient
+  presque la même teinte (luminance 118 contre 104 sur 255). Le vert de la
+  Région 2 et de son étiquette passe à `DARCgreen!60!black` (luminance 62) :
+  la carte reste en couleur dans N, et les trois Régions se séparent en gris
+  (62 · 118 · 181). Relevé par Pierre sur l'épreuve du HAREC.
+- Compilé seul en couleur (classe de E) et en gris (classe du HAREC), puis
+  dans sa mise en page HAREC : 0 erreur, teintes distinctes à l'œil.
+  `verifier_amont.py` rc=0, `sonde_dessins.py` rc=0. **Livres N, NEA et
+  HAREC non recompilés.**
+
 #### Connu — défauts voisins encore présents (28/11/2026)
 
+- Relevés le 05/12/2026 en rédigeant le HAREC (II.3) : « A » (*Ausgang*,
+  sortie) dans les dessins **amont** 136, 140 et 1091 (A) ; « NF » et « ZF »
+  dans le dessin **amont** 141 (A) ; « NF » dans le dessin **forké** 153
+  (A) ; un « 0 » égaré dans le dessin forké 45 (A), invisible, signalé au
+  journal comme caractère manquant de la *nullfont*.
 - `U_\text{NF}` dans les dessins **amont** 827 et 910 (E, non forkés) ;
   `\Delta f_{\textrm{T}}` dans le **texte** de E/`fm_2` (règle de Carson).
 
