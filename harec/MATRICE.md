@@ -159,6 +159,32 @@ Les questions de technique peuvent être adaptées du catalogue allemand
 
 ## 8. Points à arbitrer
 
+> **05/12/2026 — II.3 Circuits rédigé et compilé** (demande de Pierre :
+> « le prochain chapitre et compile »). 12 sections, ≈ 4 300 mots (7 700
+> visés), 22 figures (30 visées), 9 tableaux. Rubriques 3.1 à 3.7,
+> condensées de 33 sections E et A (≈ 22 000 mots).
+> **Écrit à neuf, à faire relire par Sylvain F6DBI :** l'amplificateur
+> opérationnel (inverseur, non inverseur, suiveur), le discriminateur de
+> Foster-Seeley et le détecteur de rapport, les filtres en π et en T, le
+> filtre à quartz.
+> **Dessins écartés pour étiquettes allemandes** (défauts de nos livres A
+> et E, au CHANGELOG) : 136, 140, 1091 (« A » pour *Ausgang*), 141
+> (« NF », « ZF »), 153 (« NF », pourtant forké en A).
+> **Document réduit** : 20 pages (28 prévues), 0 erreur, 0 débordement après
+> correction (tableau des classes passé à 4 colonnes courtes, une phrase des
+> détecteurs reprise), 22 figures entières, 0 pixel coloré. 3 « caractères
+> manquants » dans la *nullfont* : un « 0 » égaré du dessin amont 45 (PLL),
+> invisible.
+> **Compilé le 05/12/2026**, v0.40, 5 min 10 : **166 pages** (146 avant).
+> I.1 pp. 7-18, I.2 pp. 19-35, I.3 pp. 37-48, I.4 pp. 49-70, I.5 pp. 71-77,
+> II.1 pp. 79-101, II.2 pp. 103-121, **II.3 pp. 123-141** (19 pages pour
+> 28 prévues), II.6 pp. 143-162, index p. 163. 0 erreur, 0 référence
+> indéfinie, 0 « ?? », 112 figures sur 112 sans coupure, 0 pixel coloré.
+> *Erreur de ma part, corrigée :* une première compilation portait 3 labels
+> en double (`harec_passe_bas`, déjà pris en I.3) ; renommé, recompilé :
+> 0 doublon. La carte des Régions corrigée (658) est dans ce PDF.
+> PDF compressé : 1,1 Mo. **166 % 4 = 2.**
+
 > **05/12/2026 — II.2 Composants rédigé** (« le chapitre suivant »).
 > 13 sections, ≈ 4 700 mots (8 100 visés), 19 figures (24 visées),
 > 8 tableaux. Rubriques 2.1 à 2.7, condensées de 20 sections N, E et A

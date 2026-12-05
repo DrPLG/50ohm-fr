@@ -122,7 +122,25 @@
     {"ident": "harec_logique", "title": "Binaire, portes logiques et circuits intégrés"}
    ]
   },
-  {"ident": "harec_II3", "title": "Circuits", "abstract": "", "sections": []},
+  {
+   "ident": "harec_II3",
+   "title": "Circuits",
+   "abstract": "Associations de composants, diviseurs et ponts ; filtres et circuits résonants ; alimentations ; amplificateurs, classes d'amplification et amplificateur opérationnel ; détecteurs ; oscillateurs et boucle à verrouillage de phase.",
+   "sections": [
+    {"ident": "harec_serie_parallele", "title": "En série et en parallèle"},
+    {"ident": "harec_diviseur_pont", "title": "Diviseur de tension et pont"},
+    {"ident": "harec_filtres", "title": "Filtres passe-bas et passe-haut"},
+    {"ident": "harec_circuits_resonants", "title": "Circuits résonants et quartz"},
+    {"ident": "harec_redressement", "title": "Redressement et filtrage"},
+    {"ident": "harec_regulation", "title": "Régulation et alimentation à découpage"},
+    {"ident": "harec_amplificateurs", "title": "Les amplificateurs"},
+    {"ident": "harec_classes_amplification", "title": "Les classes d'amplification"},
+    {"ident": "harec_ampli_op", "title": "L'amplificateur opérationnel"},
+    {"ident": "harec_detecteurs", "title": "Les détecteurs"},
+    {"ident": "harec_oscillateurs", "title": "Les oscillateurs"},
+    {"ident": "harec_pll", "title": "La boucle à verrouillage de phase"}
+   ]
+  },
   {"ident": "harec_II4", "title": "Récepteurs", "abstract": "", "sections": []},
   {"ident": "harec_II5", "title": "Émetteurs", "abstract": "", "sections": []},
   {
