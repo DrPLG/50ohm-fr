@@ -1,10 +1,10 @@
 {
   "contenus": {
-    "date_integration": "2026-11-15",
+    "date_integration": "2026-12-12",
     "depot": "DARC-e-V/50ohm-contents-dl",
-    "instantane": "C:\\50ohm\\50ohm-contents-dl-main",
-    "note": "veille 14-15/11/2026, feuille 15 validee ; instantane a7bcec1b conserve",
-    "sha": "45ac57939d94356910700a2e4eb2b7af4ec23c2b"
+    "instantane": "E:\\50ohm\\50ohm-contents-dl-main",
+    "note": "veille 12/12/2026, feuille 16 validee ; instantane 45ac5793 conserve",
+    "sha": "1b076967c02c88ef8cde54762fdc9673a77ccbac"
   },
   "generateur": {
     "date_integration": "2026-09-17",
