@@ -155,9 +155,9 @@
     "sha256_amont": "213fe53c1f4aabf4525120a79a9231ceaa8968b9e1ded7fa67d856d2529ab56d"
   },
   "fm_3": {
-    "date_traduction": "2026-08-14",
-    "note": "ligne de base 2026-08-14 : empreinte de l'amont du jour, pas une relecture ligne a ligne",
-    "sha256_amont": "498e05e132ebcf46ec0504df22157ec5e2e7f3755963c745a55ddd9a941d06a9"
+    "date_traduction": "2026-12-12",
+    "note": "veille 12/12/2026 : coquilles amont (1b076967), traduction inchangée",
+    "sha256_amont": "05346ad800ba5a5383383d8570931107971fd3a9b9d2486523992f41c9ca7dda"
   },
   "fourier_transformation": {
     "date_traduction": "2026-08-20",
@@ -335,9 +335,9 @@
     "sha256_amont": "899313f565f9f95e5832feec9385d715799316b1b6c2e0d4164f546457b5f851"
   },
   "nvis": {
-    "date_traduction": "2026-08-16",
-    "note": "resynchronisation amont du 16/08/2026 (feuille d'arbitrage nº 5) — traduction relue contre l'amont a290eb28",
-    "sha256_amont": "5487bb43460f4a133bd4893a0486334f197cbdcc8f147c9026a5a1815885a0e7"
+    "date_traduction": "2026-12-12",
+    "note": "veille 12/12/2026 : coquilles amont (1b076967), traduction inchangée",
+    "sha256_amont": "94f245943829d8aba214e4bc503f70e46c18775544f94d2f323250a5fe7b65f9"
   },
   "ofdm": {
     "date_traduction": "2026-08-20",
@@ -595,19 +595,19 @@
     "sha256_amont": "68209a9efa1a16a65673a0d7a71024b0cb68ded4a3d9420cdc384a0b64cb5dc9"
   },
   "strom_spannung_speisung_2": {
-    "date_traduction": "2026-08-16",
-    "note": "resynchronisation amont du 16/08/2026 (feuille d'arbitrage nº 5) — traduction relue contre l'amont a290eb28",
-    "sha256_amont": "ea6e7990c800c5f86a633315d5076ff095ad7fbface75159f576a6aea4c7dd10"
+    "date_traduction": "2026-12-12",
+    "note": "veille 12/12/2026 : coquilles amont (1b076967), traduction inchangée",
+    "sha256_amont": "83fd8690c2549bebb63274b8614e98ef51124a092593d78ec050ed4c76fa5fad"
   },
   "swr_3": {
-    "date_traduction": "2026-08-16",
-    "note": "resynchronisation amont du 16/08/2026 (feuille d'arbitrage nº 5) — traduction relue contre l'amont a290eb28",
-    "sha256_amont": "f36f015a40a38a28a55698090feeb5033e89fe1a7e122a0e246058d8ccc9f845"
+    "date_traduction": "2026-12-12",
+    "note": "veille 12/12/2026 : coquilles amont (1b076967), traduction inchangée",
+    "sha256_amont": "e48628708974a892dd1f690ff1c199eaed45d8b5103ec602dcf4fbd51a769276"
   },
   "swr_meter_2": {
-    "date_traduction": "2026-08-16",
-    "note": "resynchronisation amont du 16/08/2026 (feuille d'arbitrage nº 5) — traduction relue contre l'amont a290eb28",
-    "sha256_amont": "49bc25d12f5657d4294abcf2f802008244383061916a060244968aa30228e514"
+    "date_traduction": "2026-12-12",
+    "note": "veille 12/12/2026 : coquilles amont (1b076967), traduction inchangée",
+    "sha256_amont": "c1129001239e91f32d844149b2c63f6753d6acb0cb9814988b2fce71084c04f9"
   },
   "symbole_symbolrate": {
     "date_traduction": "2026-08-20",

@@ -390,9 +390,9 @@
     "sha256_amont": "f2c16db54b8607a191a612dbf6bab78d0e6aa837361ffbd06f20a5b8f444a500"
   },
   "swr_2": {
-    "date_traduction": "2026-08-14",
-    "note": "ligne de base 2026-08-14 : empreinte de l'amont du jour, pas une relecture ligne a ligne",
-    "sha256_amont": "299d05a1714a35bd2c9b8405507580278a2f613fcebdf252166066117e4c705f"
+    "date_traduction": "2026-12-12",
+    "note": "veille 12/12/2026 : coquilles amont (1b076967), traduction inchangée",
+    "sha256_amont": "a65f1e7cfbcd2e38c097c33719105f55081f4c63392a36be2a073ad293fb7392"
   },
   "swr_meter_1": {
     "date_traduction": "2026-08-14",
@@ -465,9 +465,9 @@
     "sha256_amont": "72928c709b4af712be0ff7c42b4af4f53220d3bae2f118943b14d2f6411cfe2b"
   },
   "vna_1": {
-    "date_traduction": "2026-08-14",
-    "note": "ligne de base 2026-08-14 : empreinte de l'amont du jour, pas une relecture ligne a ligne",
-    "sha256_amont": "ed3acc24ac1951770145ad1f7d1b3e5d1ea94c171207343dc7244102caa24576"
+    "date_traduction": "2026-12-12",
+    "note": "veille 12/12/2026 : coquilles amont (1b076967), traduction inchangée",
+    "sha256_amont": "1f2dedcdd5f374d45fe2c66ac223dc3d563870cc48ab7506896ed13103108d6d"
   },
   "vorverstaerker_daempfungsglied": {
     "date_traduction": "2026-08-14",
