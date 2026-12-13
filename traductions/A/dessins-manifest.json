@@ -184,6 +184,11 @@
     "note": "Fork et francisation, Resynchronisation amont bc8dfcd8 -> 04cc9316 du 04/09/2026",
     "sha256_amont": "98790419c43523d758e9fc785a4747f7811bfcd12ece97d662ef79950a133259"
   },
+  "142": {
+    "date_fork": "2026-12-12",
+    "note": "ZF -> FI, NF -> BF (12/12/2026, II.4 HAREC)",
+    "sha256_amont": "f98882c2aa88e0fe6d959fb878f9c859ece6dae34351bc77f393a380cc38bef1"
+  },
   "153": {
     "date_fork": "2026-08-11",
     "note": "fork initial (session 2026-08-11)",
@@ -464,6 +469,11 @@
     "note": "fork initial (session 2026-08-11)",
     "sha256_amont": "dfe30a6cb0fa41b69b6beba243e3b0703249149a3a112b0f7209935ff3960235"
   },
+  "838": {
+    "date_fork": "2026-12-12",
+    "note": "ZF -> FI, NF -> BF (12/12/2026, II.4 HAREC)",
+    "sha256_amont": "c4a91960243984c963d8d8d7ba58531d9e76644562d283059f114e8fc460f8bd"
+  },
   "85": {
     "date_fork": "2026-08-11",
     "note": "fork initial (session 2026-08-11)",
@@ -518,6 +528,11 @@
     "date_fork": "2026-08-11",
     "note": "fork initial (session 2026-08-11)",
     "sha256_amont": "fd8f5f797aaa7ec96c82e7347be27c7ada540585f700a7315be7f223bba55f61"
+  },
+  "913": {
+    "date_fork": "2026-12-12",
+    "note": "ZF -> FI, NF -> BF (12/12/2026, II.4 HAREC)",
+    "sha256_amont": "8b9195f82f74168d30402cd6c2adcf0e8f8018fc214e28112679725e885369a1"
   },
   "935": {
     "date_fork": "2026-08-15",

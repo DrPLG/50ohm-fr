@@ -17,6 +17,29 @@ branche `version-a.4`.
 
 - `compiler.bat` et `fenetre_compilation.py` : étiquette de version `a.4`.
 
+#### Corrigé — E et A, abréviations « ZF » et « NF » dans les synoptiques de récepteurs (12/12/2026)
+
+- Les synoptiques de récepteurs gardaient « ZF » (*Zwischenfrequenz*) et
+  « NF » (*Niederfrequenz*) pour FI et BF, **y compris ceux déjà forkés**
+  (1055 en A et E, 810 en A). Relevé en rédigeant le chapitre II.4 du
+  HAREC ; décision de Pierre : corriger les forks.
+- « ZF » devient « FI », « NF » devient « BF » (« 1.ZF », « 2.ZF » : « FI 1 »,
+  « FI 2 ») : dessins **803** (E), **913** (A, E), **838** (A, E), **839** (E),
+  **1055** (A, E), **810** (A), **142** (A). Sept forks neufs, enregistrés au
+  manifeste ; 24 substitutions comptées, arrêt si l'une ne trouvait rien.
+- Dessin **808** (A, `spiegelfrequenzen`) : « Filtert $f_\text{e2}$ raus »
+  était traduit « Filtre $f_\text{e2}$ », ce qui dit l'inverse. Devient
+  « Élimine $f_\text{e2}$ ».
+- **Laissés tels quels :** les indices $f_\text{ZF}$ des dessins 806, 807 et
+  808 (A), parce que le texte de `spiegelfrequenzen` emploie cette notation
+  dans ses formules, verbatim de l'amont. Le HAREC en porte des copies en
+  $f_\text{FI}$ (`harec/dessins/9806.tex`, `9808.tex`).
+- `verifier_amont.py` rc=0 (682 éléments), `sonde_dessins.py` rc=0, **qui
+  rendait déjà 0 avant** : sa liste ne connaît ni « ZF » ni « NF ». Dessins
+  913, 810, 1055, 838, 839, 142 composés sans erreur dans le document réduit
+  HAREC ; 803 non composé seul (même modification que 838 et 839).
+- **Livres E, A et NEA non recompilés.**
+
 #### Corrigé — A, abréviation allemande « OW » dans deux dessins forkés (28/11/2026)
 
 - Dessins **868** (`unerwuenschte_aussendungen_3`) et **869**

@@ -159,6 +159,41 @@ Les questions de technique peuvent être adaptées du catalogue allemand
 
 ## 8. Points à arbitrer
 
+> **12/12/2026 — II.4 Récepteurs rédigé** (« le chapitre suivant »).
+> 11 sections, ≈ 4 300 mots (3 800 visés), 15 figures (12 visées),
+> 3 tableaux. Rubriques 4.1 à 4.4, condensées de 21 sections N, E et A
+> (≈ 6 900 mots). Détecteurs et BFO de la BLU renvoyés à II.3 ;
+> intermodulation, blocage et méthode de l'atténuateur à I.3.
+> **Écrit à neuf, à faire relire par Sylvain F6DBI :** le calibrateur à
+> quartz, le haut-parleur et le casque, le tableau du récepteur par classe
+> d'émission (A1A, A3E, J3E, F3E), les montages supradyne et infradyne, la
+> première FI au-dessus de 30 MHz, le facteur de forme, le canal adjacent,
+> la sensibilité, la stabilité ; les niveaux de S9 en dBm sont calculés
+> (−73 et −93 dBm).
+> **Dessins :** les synoptiques portaient « ZF » et « NF », y compris dans
+> nos forks : **corrigés dans A et E** (décision de Pierre, CHANGELOG),
+> livres E et A non recompilés. Copies propres au HAREC 9806 et 9808 en
+> $f_\mathrm{FI}$, le livre A gardant $f_\mathrm{ZF}$, cohérent avec son
+> texte. Trois synoptiques (913, 810, 1055) **sortis des notes** : bornés à
+> 0,45 de la largeur, les étiquettes du 810 se chevauchaient.
+> **Document réduit** : 18 pages (13 prévues), 0 erreur, 0 « ?? »,
+> 0 pixel coloré, 2 débordements de 0,6 et 1,1 pt ; 6 « caractères
+> manquants » dans la *nullfont* (un « 0 », à la sortie des pages du
+> mélangeur et du double superhétérodyne ; dessin fautif non identifié,
+> rien de visible sur l'épreuve). Corrigés sur épreuve : 23 décimales en mode math passées
+> en `\num{}` (« 3, 955 »), formules de la fréquence image en liste,
+> 1 faux positif d'unité (« 2 s'écrit » lu en secondes).
+> **Compilé le 12/12/2026** (accord de Pierre), v0.40, 6 min 25 :
+> **184 pages** (166 avant). I.1 pp. 7-18, I.2 pp. 19-35, I.3 pp. 37-48,
+> I.4 pp. 49-70, I.5 pp. 71-77, II.1 pp. 79-101, II.2 pp. 103-121,
+> II.3 pp. 123-141, **II.4 pp. 143-160** (18 pages pour 13 prévues),
+> II.6 pp. 161-180, index p. 181. 0 erreur, 0 référence indéfinie,
+> 0 label en double, 0 « ?? », 127 figures sur 127 sans coupure (`.aux`),
+> 0 pixel coloré. Débordements : ceux déjà connus, plus les 0,6 et 1,1 pt
+> de II.4 ; 9 caractères manquants dans la *nullfont* (3 connus du dessin
+> 45, 6 de II.4). Les dessins corrigés (ZF/NF) sont dans ce PDF.
+> PDF compressé : 1,2 Mo. **184 % 4 = 0.**
+
 > **05/12/2026 — II.3 Circuits rédigé et compilé** (demande de Pierre :
 > « le prochain chapitre et compile »). 12 sections, ≈ 4 300 mots (7 700
 > visés), 22 figures (30 visées), 9 tableaux. Rubriques 3.1 à 3.7,

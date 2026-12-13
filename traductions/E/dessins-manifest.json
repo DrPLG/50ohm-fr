@@ -239,6 +239,11 @@
     "note": "fork initial (session 2026-08-11)",
     "sha256_amont": "4ba428179339e1ed2c603237f32a71fc06f86897c99d5ea694491050d1ae588c"
   },
+  "803": {
+    "date_fork": "2026-12-12",
+    "note": "ZF -> FI, NF -> BF (12/12/2026, II.4 HAREC)",
+    "sha256_amont": "c72a714fd40c9392132c136429063244c867af0bf17df5f7b6b898304b0a8561"
+  },
   "816": {
     "date_fork": "2026-10-21",
     "note": "Fork mise en page 21/10/2026 : composants reduits (bipoles/length=0.7cm) comme 1141, harmonisation des etapes, decision de Pierre",
@@ -258,6 +263,16 @@
     "date_fork": "2026-08-11",
     "note": "fork initial (session 2026-08-11)",
     "sha256_amont": "dfe30a6cb0fa41b69b6beba243e3b0703249149a3a112b0f7209935ff3960235"
+  },
+  "838": {
+    "date_fork": "2026-12-12",
+    "note": "ZF -> FI, NF -> BF (12/12/2026, II.4 HAREC)",
+    "sha256_amont": "c4a91960243984c963d8d8d7ba58531d9e76644562d283059f114e8fc460f8bd"
+  },
+  "839": {
+    "date_fork": "2026-12-12",
+    "note": "ZF -> FI, NF -> BF (12/12/2026, II.4 HAREC)",
+    "sha256_amont": "8571113680c338001b88b7ba3be56cc12aec7b2db9198e86f47abe66e72cc2cc"
   },
   "842": {
     "date_fork": "2026-08-11",
@@ -328,6 +343,11 @@
     "date_fork": "2026-08-11",
     "note": "fork initial (session 2026-08-11)",
     "sha256_amont": "46b4b0e9173ef15a348ccd6c5e54cf4e51f231753d27c6cfe004638bed5fccdf"
+  },
+  "913": {
+    "date_fork": "2026-12-12",
+    "note": "ZF -> FI, NF -> BF (12/12/2026, II.4 HAREC)",
+    "sha256_amont": "8b9195f82f74168d30402cd6c2adcf0e8f8018fc214e28112679725e885369a1"
   },
   "914": {
     "date_fork": "2026-08-11",

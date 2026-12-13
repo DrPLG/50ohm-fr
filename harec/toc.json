@@ -141,7 +141,24 @@
     {"ident": "harec_pll", "title": "La boucle à verrouillage de phase"}
    ]
   },
-  {"ident": "harec_II4", "title": "Récepteurs", "abstract": "", "sections": []},
+  {
+   "ident": "harec_II4",
+   "title": "Récepteurs",
+   "abstract": "Du récepteur à amplification directe au double changement de fréquence ; mélangeur et fréquence image ; réception de la télégraphie, de l'AM, de la BLU et de la FM ; rôle de chaque étage ; sélectivité, sensibilité, stabilité et tenue aux signaux forts.",
+   "sections": [
+    {"ident": "harec_amplification_directe", "title": "Le récepteur à amplification directe"},
+    {"ident": "harec_superheterodyne", "title": "Le récepteur superhétérodyne"},
+    {"ident": "harec_melangeur", "title": "Le mélangeur"},
+    {"ident": "harec_frequence_image", "title": "La fréquence image"},
+    {"ident": "harec_double_changement", "title": "Le double changement de fréquence"},
+    {"ident": "harec_reception_modes", "title": "Recevoir A1A, A3E, J3E et F3E"},
+    {"ident": "harec_cag_smetre", "title": "CAG, S-mètre et silencieux"},
+    {"ident": "harec_entree_recepteur", "title": "Atténuateur, préamplificateur et calibrateur"},
+    {"ident": "harec_haut_parleur", "title": "L'amplificateur BF et le haut-parleur"},
+    {"ident": "harec_selectivite_sensibilite", "title": "Sélectivité, sensibilité, stabilité"},
+    {"ident": "harec_signaux_forts", "title": "Tenue aux signaux forts"}
+   ]
+  },
   {"ident": "harec_II5", "title": "Émetteurs", "abstract": "", "sections": []},
   {
    "ident": "harec_II6",
