@@ -159,7 +159,22 @@
     {"ident": "harec_signaux_forts", "title": "Tenue aux signaux forts"}
    ]
   },
-  {"ident": "harec_II5", "title": "Émetteurs", "abstract": "", "sections": []},
+  {
+   "ident": "harec_II5",
+   "title": "Émetteurs",
+   "abstract": "De l'oscillateur à l'antenne : synoptiques avec ou sans changement de fréquence, multiplication, émetteurs A1A, J3E et F3E, microphone, étage final, ALC et transverteur, puis les qualités qu'on attend d'un émetteur.",
+   "sections": [
+    {"ident": "harec_emetteur_synoptique", "title": "Le synoptique de l'émetteur"},
+    {"ident": "harec_multiplication", "title": "La multiplication de fréquence"},
+    {"ident": "harec_emetteur_telegraphie", "title": "L'émetteur de télégraphie"},
+    {"ident": "harec_emetteur_blu", "title": "L'émetteur BLU"},
+    {"ident": "harec_emetteur_fm", "title": "L'émetteur FM"},
+    {"ident": "harec_microphone", "title": "Le microphone"},
+    {"ident": "harec_ampli_puissance", "title": "L'amplificateur de puissance"},
+    {"ident": "harec_alc_transverteur", "title": "ALC et transverteur"},
+    {"ident": "harec_caracteristiques_emetteur", "title": "Les caractéristiques d'un émetteur"}
+   ]
+  },
   {
    "ident": "harec_II6",
    "title": "Propagation et antennes",

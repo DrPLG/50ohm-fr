@@ -17,6 +17,17 @@ branche `version-a.4`.
 
 - `compiler.bat` et `fenetre_compilation.py` : étiquette de version `a.4`.
 
+#### Corrigé — E et A, sigles allemands dans quatre dessins d'émetteurs (13/12/2026)
+
+- E/914 (ALC, section `alc`) : « NF » devient « BF », « Balance- /
+  modulateur » devient « Modulateur / équilibré ».
+- A/759 et A/500 (fork neuf) : `f_\mathrm{OSZ}` devient `f_\mathrm{OSC}`,
+  graphie que le texte de `modulatoren` employait déjà.
+- A/155 (fork neuf, `fm_3`) : « NF/BB » devient « BF ».
+- Relevé en préparant le chapitre II.5 du manuel HAREC. `sonde_dessins.py`
+  ne connaît ni « NF » ni « OSZ » : il rendait 0 avant comme après.
+  Livres E et A non recompilés.
+
 #### Corrigé — E et A, abréviations « ZF » et « NF » dans les synoptiques de récepteurs (12/12/2026)
 
 - Les synoptiques de récepteurs gardaient « ZF » (*Zwischenfrequenz*) et

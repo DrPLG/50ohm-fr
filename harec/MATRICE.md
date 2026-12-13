@@ -159,6 +159,42 @@ Les questions de technique peuvent être adaptées du catalogue allemand
 
 ## 8. Points à arbitrer
 
+> **13/12/2026 — II.5 Émetteurs rédigé** (« le chapitre suivant »).
+> 9 sections, ≈ 3 560 mots (3 800 visés), 12 figures (12 visées),
+> 1 tableau. Rubriques 5.1 à 5.4, condensées de aufbau_sender (N),
+> frequenzvervielfacher_1/2, transverter_1/2, alc, modulatoren, ssb_2/3,
+> leistungsvertaerker, parasitaere_schwingungen, oszillator_spannungs-
+> stabilitaet, senderausgangsleistung, unerwuenschte_aussendungen_3.
+> Renvois plutôt que redites : modulations, excursion, Carson (II.1) ;
+> PEP, rendement, émissions non désirées (I.3) ; plafonds (I.2) ; classes
+> d'amplification, VCO (II.3) ; boîte d'accord (I.4) ; mélangeur en
+> anneau, haut-parleur (II.4). L'encart France de A/leistungsvertaerker
+> n'est pas repris (I.2 traite les puissances).
+> **Écrit à neuf, absent du corpus — à faire relire par Sylvain F6DBI :**
+> BLU par déphasage ; claquements de manipulation (flancs ≈ 5 ms) ;
+> types de microphones (dynamique, électret, piézo), égaliseur et
+> compresseur ; FM indirecte par la phase ; rayonnement du coffret ;
+> méthodes chiffrées (changement de fréquence 9 → 14,2 MHz, ppm,
+> transformateur d'adaptation, excursion après multiplication).
+> **Dessins** : 914 (E) « NF » → « BF », « Balance-/modulateur » →
+> « Modulateur/équilibré » ; 759 (A) et 500 (A, fork neuf) `f_OSZ` →
+> `f_OSC`, comme le texte de A/modulatoren ; 155 (A, fork neuf) « NF/BB »
+> → « BF ». `verifier_amont.py` 684 éléments, 0 dérive ; sonde rc=0.
+> **Document réduit** (16 p.) : 0 erreur, 0 débordement, 0 référence
+> indéfinie, 0 « ?? », 0 pixel coloré, 9 « Missing character 0 in
+> nullfont » (bénins, connus). Sur épreuve : 914, 843 et 1092 sortis de
+> la marge (étiquettes superposées ou illisibles en A5), tableau des
+> microphones réduit à deux colonnes. Épreuve :
+> `build-HAREC/epreuve-II5-reduit.pdf`.
+> **Livre complet compilé le 13/12 (18 h 34 → 18 h 43, accord de
+> Pierre) : 200 pages** (200 % 4 = 0), II.5 p. 161-176, II.6 p. 177,
+> index p. 197. 0 erreur, 0 référence indéfinie, 0 label en double,
+> 0 « ?? », 0 note de marge trop haute, 139 figures dont 0 coupée,
+> 0 pixel coloré. 15 débordements, **aucun dans II.5** (valeurs_efficaces
+> 8,4 pt, connus, et 6 × 0,34 pt dans la table des matières) ; 18 « Missing
+> character 0 in nullfont ». Compressé : `livre-HAREC-v0.1-a5-nb.pdf`,
+> 1,55 Mo.
+
 > **12/12/2026 — II.4 Récepteurs rédigé** (« le chapitre suivant »).
 > 11 sections, ≈ 4 300 mots (3 800 visés), 15 figures (12 visées),
 > 3 tableaux. Rubriques 4.1 à 4.4, condensées de 21 sections N, E et A
