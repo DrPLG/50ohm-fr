@@ -196,6 +196,20 @@
     {"ident": "harec_guides_ondes", "title": "Guides d'ondes"}
    ]
   },
-  {"ident": "harec_II7", "title": "Mesures", "abstract": "", "sections": []}
+  {
+   "ident": "harec_II7",
+   "title": "Mesures",
+   "abstract": "Mesurer une tension, un courant, une résistance, une puissance, un ROS, une fréquence ou une résonance : quel appareil choisir, comment le brancher, et ce que vaut le résultat.",
+   "sections": [
+    {"ident": "harec_mesurer_tension_courant", "title": "Mesurer tension, courant et résistance"},
+    {"ident": "harec_galvanometre_multimetre", "title": "Le galvanomètre et le multimètre"},
+    {"ident": "harec_erreurs_mesure", "title": "Les erreurs de mesure"},
+    {"ident": "harec_oscilloscope", "title": "L'oscilloscope et l'analyseur de spectre"},
+    {"ident": "harec_mesure_puissance_hf", "title": "Mesurer la puissance d'un émetteur"},
+    {"ident": "harec_mesure_ros", "title": "Mesurer le ROS"},
+    {"ident": "harec_mesure_frequence", "title": "Mesurer une fréquence"},
+    {"ident": "harec_ondemetre_resonance", "title": "L'ondemètre et la mesure de la résonance"}
+   ]
+  }
  ]
 }

@@ -159,6 +159,30 @@ Les questions de technique peuvent être adaptées du catalogue allemand
 
 ## 8. Points à arbitrer
 
+> **22/12/2026 — II.7 Mesures rédigé : la partie II est complète.**
+> 8 sections, ≈ 2 540 mots (2 500 visés), 6 figures (6 visées : 238,
+> 1004, 1005, 576, 499, 1126 ; aucun fork neuf), 2 tableaux.
+> Rubriques 7.1 et 7.2. Renvois : ROS (I.4), PEP (I.3), valeurs
+> efficaces (II.1), pont de Wheatstone (II.3), essai à deux tons (II.5).
+> **Écrit à neuf, absent du corpus — à faire relire par Sylvain F6DBI :**
+> galvanomètre, shunt et résistance additionnelle ; classe de précision ;
+> mesure d'une résistance (position du voltmètre) ; taux de modulation à
+> l'oscilloscope ; ondemètre à absorption ; dip-mètre ; exemples chiffrés.
+> **Contradiction relevée entre nos encarts France :** N/`dummy_load_1`
+> (et I.2 ici) dit la charge non rayonnante **non obligatoire** ;
+> A/`leistungsvertaerker` l'associe à l'indicateur de puissance comme
+> imposée par le texte. II.7 suit N et I.2. A non corrigé : à trancher.
+> **Document réduit** (11 p.) : 0 erreur, 0 débordement, 0 référence
+> indéfinie, 0 pixel coloré, 1 « Missing character ; in nullfont »
+> (bénin). `verifier_amont.py` 684 éléments, 0 dérive. Épreuve :
+> `build-HAREC/epreuve-II7-reduit.pdf`.
+> **Livre complet compilé le 22/12 (18 h 13 → 18 h 24, accord de
+> Pierre) : 212 pages** (212 % 4 = 0), II.7 p. 197-208, index p. 209.
+> 0 erreur, 0 référence indéfinie, 0 label en double, 0 « ?? », 0 note
+> de marge trop haute, 145 figures dont 0 coupée, 0 page en couleur
+> (`inkcov`). 16 débordements, **aucun dans II.7** (7 × 0,34 pt à la
+> table des matières, le reste connu). Compressé : 1,67 Mo.
+
 > **13/12/2026 — II.5 Émetteurs rédigé** (« le chapitre suivant »).
 > 9 sections, ≈ 3 560 mots (3 800 visés), 12 figures (12 visées),
 > 1 tableau. Rubriques 5.1 à 5.4, condensées de aufbau_sender (N),
