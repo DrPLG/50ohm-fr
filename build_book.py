@@ -15,7 +15,22 @@ Usage :
 
 Licence des contenus : CC BY 4.0 — 50ohm.de-Autorenteam / DARC e. V.
 
-Version du script : v0.40
+Version du script : v0.41
+    v0.41 — édition du catalogue de questions (feuille d'arbitrage nº 17,
+            décision de Pierre du 22/12/2026). L'amont livre depuis le
+            21/12/2026 DEUX catalogues côte à côte, fragenkatalog3b.json et
+            fragenkatalog4.json (examens à partir du 01/04/2027). La v0.24
+            les aurait chargés tous les deux, la 4e édition écrasant la 3e,
+            avec les images de metadata3b.json : 35 questions au nouveau
+            texte sous l'ancien dessin, sans aucune erreur.
+            *Garde-fou* : plusieurs éditions présentes et aucun choix =
+            arrêt (rc=2). *--catalogue 3b|4* choisit ; les métadonnées
+            suivent l'édition retenue. Une seule édition présente : elle est
+            prise d'office, rien ne change.
+            *Réponses de la 4e édition* : elles sont écrites entièrement en
+            $\qty{…}{…}$, que le moteur compose en formule hors texte (E 20
+            -> 336, A 26 -> 513). Celles qui ne sont qu'une grandeur siunitx
+            restent en ligne. Sans objet, donc inactif, pour la 3e édition.
     v0.40 — maquette A5 une colonne seulement (07/11/2026) : un tableau du
             corps ne peut plus être séparé de sa légende par une coupure de
             page (\nopagebreak en fin de DARCtabular). Cas : tableau des ROS
@@ -1088,7 +1103,7 @@ class QuestionBuilder:
     }
 
     def __init__(self, contents: Path, renderer_factory, translations: dict | None = None,
-                 catalogues_locaux=()):
+                 catalogues_locaux=(), edition_catalogue="3b"):
         # v0.24 — TOUS les catalogues du dossier, pas seulement le 3b.
         #
         # Les 11 questions propres au cursus SWL vivent dans un fichier
@@ -1099,7 +1114,12 @@ class QuestionBuilder:
         #
         # Le glob est trie pour que l'ordre de chargement soit deterministe.
         dossier_q = contents / "contents/questions"
-        catalogues = sorted(dossier_q.glob("fragenkatalog*.json"))
+        #
+        # v0.41 — une seule ÉDITION du catalogue officiel, celle que
+        # choisir_catalogue() a retenue, et les métadonnées de la même.
+        catalogues = [p for p in sorted(dossier_q.glob("fragenkatalog*.json"))
+                      if not (m := MOTIF_CATALOGUE.fullmatch(p.name))
+                      or m[1] == edition_catalogue]
         if not catalogues:
             raise SystemExit(
                 f"!! aucun fragenkatalog*.json dans {dossier_q}")
@@ -1118,8 +1138,10 @@ class QuestionBuilder:
         self.locales = set()
         self.corrige = {}
         self.metadata = json.loads(
-            (contents / "contents/questions/metadata3b.json").read_text(encoding="utf-8")
+            (contents / f"contents/questions/metadata{edition_catalogue}.json"
+             ).read_text(encoding="utf-8")
         )
+        self.grandeurs_en_ligne = edition_catalogue != "3b"
         layout_file = contents / "contents/metadata/question_layout.json"
         self.layouts = json.loads(layout_file.read_text(encoding="utf-8")) if layout_file.exists() else {}
         self.renderer_factory = renderer_factory
@@ -1161,7 +1183,15 @@ class QuestionBuilder:
         pic = metadata.get(f"picture_{letter}", "")
         if pic:
             return f"\\DARCimage{{{ascale}\\linewidth}}{{{pic}include}}"
-        return self._inline(question.get(f"answer_{letter}", ""))
+        rendu = self._inline(question.get(f"answer_{letter}", ""))
+        if self.grandeurs_en_ligne:
+            # v0.41 — « $\qty{26}{\decibel}$ » seul : le moteur en fait une
+            # formule hors texte. Une grandeur reste en ligne, une vraie
+            # formule (\frac, \sqrt…) garde sa ligne.
+            rendu = re.sub(
+                r"\\begin\{displaymath\}(\\(?:qty|num|unit|qtyrange|numrange)\b.*)"
+                r"\\end\{displaymath\}", r"$\1$", rendu.strip(), flags=re.S)
+        return rendu
 
     def build(self, number: str) -> str:
         question = self.questions.get(number)
@@ -1222,6 +1252,36 @@ class QuestionBuilder:
             f"\\{macro}{{{number}}}{{{qtext}}}{{{qpic}}}"
             f"{{{answers[0]}}}{{{answers[1]}}}{{{answers[2]}}}{{{answers[3]}}}\n"
         )
+
+
+# v0.41 — édition du catalogue officiel. Seuls les fragenkatalog<nombre>… sont
+# des ÉDITIONS, exclusives l'une de l'autre ; fragenkatalog_swl.json s'ajoute à
+# celle qu'on retient.
+MOTIF_CATALOGUE = re.compile(r"fragenkatalog(\d\w*)\.json")
+
+
+def editions_catalogue(contents: Path) -> list:
+    """Éditions du catalogue officiel présentes dans l'instantané amont."""
+    return sorted(m[1] for m in (MOTIF_CATALOGUE.fullmatch(p.name) for p in
+                                 (contents / "contents/questions").glob("*.json")) if m)
+
+
+def choisir_catalogue(contents: Path, demande: str | None) -> str:
+    """Rend l'édition à composer, ou arrête le script : jamais deux à la fois."""
+    presentes = editions_catalogue(contents)
+    if demande is not None:
+        if demande not in presentes:
+            print(f"!! --catalogue {demande} : édition absente de l'instantané "
+                  f"(présentes : {', '.join(presentes) or 'aucune'}).", file=sys.stderr)
+            sys.exit(2)
+        return demande
+    if len(presentes) != 1:
+        print(f"!! {len(presentes)} éditions du catalogue de questions dans l'instantané "
+              f"({', '.join(presentes)}) : choisir avec --catalogue.\n"
+              "   Sans choix, le livre mêlerait les textes de l'une et les dessins "
+              "de l'autre.", file=sys.stderr)
+        sys.exit(2)
+    return presentes[0]
 
 
 # ---------------------------------------------------------------------------
@@ -2673,6 +2733,9 @@ def main():
                          "besoin pour les questions de la classe N. Les répertoires "
                          "--translations l'emportent en cas de doublon.")
     ap.add_argument("--input", "-i", required=True, help="Chemin du dépôt 50ohm-contents-dl")
+    ap.add_argument("--catalogue", default=None, metavar="ÉDITION",
+                    help="Édition du catalogue de questions (v0.41) : 3b ou 4. "
+                         "Obligatoire si l'instantané en contient plusieurs.")
     ap.add_argument("--output", "-o", default="build-book")
     ap.add_argument("--version-label", default="0.1",
                     help="numéro de version affiché sur la page de titre (fr)")
@@ -2723,7 +2786,7 @@ def main():
         (contents / "latex" / "settings.tex", "fichiers LaTeX du dépôt de contenus"),
         (toc_path, f"sommaire de l'édition {args.edition}"),
         (contents / "contents" / "sections", "sections DARCdown"),
-        (contents / "contents" / "questions" / "fragenkatalog3b.json", "catalogue de questions"),
+        (contents / "contents" / "questions", "catalogue de questions"),
     ]
     manquants = [(p, quoi) for p, quoi in attendus if not p.exists()]
     if manquants:
@@ -2741,6 +2804,7 @@ def main():
         else:
             print("   ce chemin n'existe pas ou n'est pas un répertoire.", file=sys.stderr)
         sys.exit(2)
+    catalogue = choisir_catalogue(contents, args.catalogue)
 
     for _tr in args.translations:
         tr_root = Path(_tr).resolve()
@@ -3063,7 +3127,8 @@ def main():
             q_translations.update(json.loads((d / "questions.json").read_text(encoding="utf-8")))
     qb = QuestionBuilder(
         contents, lambda: BookLaTeXRenderer(), translations=q_translations,
-        catalogues_locaux=sorted((local / "questions").glob("*.json")) if est_autonome else ())
+        catalogues_locaux=sorted((local / "questions").glob("*.json")) if est_autonome else (),
+        edition_catalogue=catalogue)
     question_renderer = qb.build
 
     toc = json.loads(toc_path.read_text(encoding="utf-8"))

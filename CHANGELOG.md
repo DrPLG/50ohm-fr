@@ -17,6 +17,16 @@ branche `version-a.4`.
 
 - `compiler.bat` et `fenetre_compilation.py` : étiquette de version `a.4`.
 
+#### Ajouté — `build_book.py` v0.41, choix du catalogue de questions (22/12/2026)
+
+- L'amont livre désormais deux éditions du catalogue (3b et 4). Le script
+  s'arrête (rc=2) si l'instantané en contient plusieurs sans choix ;
+  `--catalogue 3b|4` choisit, textes et métadonnées ensemble.
+- En 4ᵉ édition, une réponse réduite à une grandeur siunitx reste en ligne.
+- Neutre pour la a.4, qui reste en 3ᵉ édition (décision de Pierre, feuille
+  nº 17) : arbres N, E, A, NEA, SWL, CA, CIR 1, CIR 2, HAREC et A allemand
+  identiques à la v0.40, par génération sans compilation.
+
 #### Corrigé — E et A, sigles allemands dans quatre dessins d'émetteurs (13/12/2026)
 
 - E/914 (ALC, section `alc`) : « NF » devient « BF », « Balance- /
