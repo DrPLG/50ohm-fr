@@ -160,7 +160,7 @@ Les questions de technique peuvent être adaptées du catalogue allemand
 ## 8. Points à arbitrer
 
 > **23/12/2026 — partie III, liminaires et formulaire rédigés : le manuel
-> est complet, il reste à compiler le livre et à le faire relire.**
+> est complet et compilé, il reste à le faire relire.**
 > Chapitres 13 et 14 (deux examens blancs, 80 questions neuves RE101 à
 > TE220), 15 (corrigés commentés), 16 (formulaire) ; `avant-propos.md` et
 > `mode-emploi.md`. **Source unique des examens : `harec/examens.py`** ;
@@ -174,8 +174,15 @@ Les questions de technique peuvent être adaptées du catalogue allemand
 > 0 page en couleur, 3 « Missing character » de nullfont (bénin). Relu
 > sur épreuve : `build-HAREC-gen/reduit-III.pdf`. Les 125 sections déjà
 > compilées ressortent identiques.
-> **Livre complet non compilé.** Estimation : 212 + 38 = environ 250 pages,
-> pour 260 visées ; vérifier `pages % 4`.
+> **Livre complet compilé le 23/12 (4 h 31 → 4 h 43, accord de Pierre) :
+> 252 pages** (252 % 4 = 0) pour 260 visées ; partie III p. 215-242,
+> formulaire p. 243, index p. 249. 0 erreur, 0 référence indéfinie,
+> 0 « ?? », 0 note de marge trop haute, 80 questions et 147 figures dont
+> 0 coupée, 0 page en couleur. 20 débordements, aucun dans les pages
+> neuves (11 × 0,34 pt à la table des matières, 8,4 pt au plus).
+> 22 « Missing character » de nullfont. Compressé : 1,87 Mo.
+> `verifier_figures.py` ne connaît pas HAREC (rc=2) : figures mesurées
+> dans le `.aux`.
 > **À valider par Pierre :** l'avant-propos (non signé) ; la calculatrice,
 > dont aucune page de l'ANFR lue ne dit si elle est permise (le mode
 > d'emploi renvoie au centre d'examen) ; toujours la charge non rayonnante.

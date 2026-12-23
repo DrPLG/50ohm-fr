@@ -24,7 +24,7 @@ branche `version-a.4`.
   d'emploi de l'examen. 80 questions écrites pour l'ouvrage.
 - `harec/examens.py` : source unique des questions, des grilles et des
   corrigés ; `--verifier` contrôle que les fichiers produits la suivent.
-- Moteur inchangé. Livre complet pas encore recompilé.
+- Moteur inchangé. Livre complet compilé : 252 pages.
 
 #### Ajouté — `build_book.py` v0.41, choix du catalogue de questions (22/12/2026)
 
