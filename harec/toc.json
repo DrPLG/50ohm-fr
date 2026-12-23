@@ -210,6 +210,44 @@
     {"ident": "harec_mesure_frequence", "title": "Mesurer une fréquence"},
     {"ident": "harec_ondemetre_resonance", "title": "L'ondemètre et la mesure de la résonance"}
    ]
+  },
+  {
+   "ident": "harec_III1",
+   "title": "Examen blanc nº 1",
+   "abstract": "Quarante questions au format de l'examen, vingt de réglementation et vingt de technique. À faire montre en main, sans revenir au cours.",
+   "sections": [
+    {"ident": "harec_blanc1_reglementation", "title": "Épreuve de réglementation"},
+    {"ident": "harec_blanc1_technique", "title": "Épreuve technique"}
+   ]
+  },
+  {
+   "ident": "harec_III2",
+   "title": "Examen blanc nº 2",
+   "abstract": "Quarante autres questions, de même composition. À garder pour la fin de la préparation.",
+   "sections": [
+    {"ident": "harec_blanc2_reglementation", "title": "Épreuve de réglementation"},
+    {"ident": "harec_blanc2_technique", "title": "Épreuve technique"}
+   ]
+  },
+  {
+   "ident": "harec_III3",
+   "title": "Corrigés commentés",
+   "abstract": "Pour chaque épreuve, la grille des réponses, puis l'explication de chacune, l'erreur que cachent les fausses réponses et le chapitre à relire.",
+   "sections": [
+    {"ident": "harec_corrige1_reglementation", "title": "Examen nº 1, réglementation"},
+    {"ident": "harec_corrige1_technique", "title": "Examen nº 1, technique"},
+    {"ident": "harec_corrige2_reglementation", "title": "Examen nº 2, réglementation"},
+    {"ident": "harec_corrige2_technique", "title": "Examen nº 2, technique"}
+   ]
+  },
+  {
+   "ident": "harec_annexe",
+   "title": "Formulaire",
+   "abstract": "Les formules de l'épreuve technique et les nombres de l'épreuve de réglementation, réunis pour les dernières révisions.",
+   "sections": [
+    {"ident": "harec_formulaire_technique", "title": "Les formules"},
+    {"ident": "harec_formulaire_reglementation", "title": "Les nombres de la réglementation"}
+   ]
   }
  ]
 }

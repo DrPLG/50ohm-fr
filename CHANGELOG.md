@@ -17,6 +17,15 @@ branche `version-a.4`.
 
 - `compiler.bat` et `fenetre_compilation.py` : étiquette de version `a.4`.
 
+#### Ajouté — manuel HAREC, partie III, liminaires et formulaire (23/12/2026)
+
+- Deux examens blancs au format de l'examen (2 × 20 questions chacun,
+  barème +1 / 0), corrigés commentés, formulaire, avant-propos et mode
+  d'emploi de l'examen. 80 questions écrites pour l'ouvrage.
+- `harec/examens.py` : source unique des questions, des grilles et des
+  corrigés ; `--verifier` contrôle que les fichiers produits la suivent.
+- Moteur inchangé. Livre complet pas encore recompilé.
+
 #### Ajouté — `build_book.py` v0.41, choix du catalogue de questions (22/12/2026)
 
 - L'amont livre désormais deux éditions du catalogue (3b et 4). Le script

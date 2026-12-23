@@ -1,0 +1,749 @@
+{
+ "sections": [
+  {
+   "title": "Examens blancs",
+   "sections": [
+    {
+     "title": "Examen blanc RE1",
+     "questions": [
+      {
+       "number": "RE101",
+       "class": "HAREC",
+       "question": "Dans quel territoire se trouve une station dont l'indicatif commence par FR ?",
+       "answer_a": "La Réunion",
+       "answer_b": "La Guadeloupe",
+       "answer_c": "La Martinique",
+       "answer_d": "La Guyane"
+      },
+      {
+       "number": "RE102",
+       "class": "HAREC",
+       "question": "Quel préfixe un radioamateur français place-t-il devant son indicatif lorsqu'il émet lors d'un court séjour en Suisse ?",
+       "answer_a": "HB9",
+       "answer_b": "HB0",
+       "answer_c": "OE",
+       "answer_d": "DL"
+      },
+      {
+       "number": "RE103",
+       "class": "HAREC",
+       "question": "Que désigne un indicatif français dont le suffixe commence par la lettre K ?",
+       "answer_a": "Un radio-club",
+       "answer_b": "Une station répétitrice",
+       "answer_c": "Un ressortissant de l'Union européenne installé en France",
+       "answer_d": "Un satellite"
+      },
+      {
+       "number": "RE104",
+       "class": "HAREC",
+       "question": "Quel préfixe porte l'indicatif spécial attribué pour un événement en France continentale ?",
+       "answer_a": "TM",
+       "answer_b": "TK",
+       "answer_c": "TO",
+       "answer_d": "TX"
+      },
+      {
+       "number": "RE105",
+       "class": "HAREC",
+       "question": "Quelle peine encourt une personne qui utilise une installation d'émission d'amateur sans posséder le certificat d'opérateur ?",
+       "answer_a": "Six mois d'emprisonnement et 30 000 € d'amende",
+       "answer_b": "Un an d'emprisonnement et 45 000 € d'amende",
+       "answer_c": "Cinq ans d'emprisonnement et 300 000 € d'amende",
+       "answer_d": "La seule suspension de l'indicatif"
+      },
+      {
+       "number": "RE106",
+       "class": "HAREC",
+       "question": "Quel résultat faut-il obtenir pour réussir l'examen ?",
+       "answer_a": "Au moins 10 sur 20 à chaque épreuve",
+       "answer_b": "Une moyenne d'au moins 10 sur 20 sur les deux épreuves",
+       "answer_c": "Au moins 12 sur 20 à chaque épreuve",
+       "answer_d": "Au moins 15 sur 20 à une épreuve, au choix"
+      },
+      {
+       "number": "RE107",
+       "class": "HAREC",
+       "question": "Quelle largeur de bande occupée ne faut-il pas dépasser dans la bande de $\\num{144}$ à $\\qty{146}{\\mega\\hertz}$ ?",
+       "answer_a": "$\\num{20}$ $\\unit{\\kilo\\hertz}$",
+       "answer_b": "$\\num{12}$ $\\unit{\\kilo\\hertz}$",
+       "answer_c": "$\\num{6}$ $\\unit{\\kilo\\hertz}$",
+       "answer_d": "$\\num{2,7}$ $\\unit{\\kilo\\hertz}$"
+      },
+      {
+       "number": "RE108",
+       "class": "HAREC",
+       "question": "Quelle classe d'émission désigne la téléphonie en bande latérale unique à porteuse supprimée ?",
+       "answer_a": "J3E",
+       "answer_b": "A3E",
+       "answer_c": "R3E",
+       "answer_d": "F3E"
+      },
+      {
+       "number": "RE109",
+       "class": "HAREC",
+       "question": "Que désigne la classe d'émission A1A ?",
+       "answer_a": "La télégraphie Morse par tout ou rien, reçue à l'oreille",
+       "answer_b": "La téléphonie en modulation d'amplitude",
+       "answer_c": "La télégraphie automatique en modulation de fréquence",
+       "answer_d": "La transmission de données en modulation de phase"
+      },
+      {
+       "number": "RE110",
+       "class": "HAREC",
+       "question": "Que signifient les quatre premiers caractères de la désignation 2K70J3E ?",
+       "answer_a": "La largeur de bande nécessaire est de $\\qty{2,7}{\\kilo\\hertz}$.",
+       "answer_b": "La largeur de bande nécessaire est de $\\qty{270}{\\kilo\\hertz}$.",
+       "answer_c": "La fréquence d'émission est de $\\qty{2,7}{\\kilo\\hertz}$.",
+       "answer_d": "La puissance d'émission est de $\\qty{2,7}{\\kilo\\watt}$."
+      },
+      {
+       "number": "RE111",
+       "class": "HAREC",
+       "question": "Dans quel cas une station d'amateur peut-elle transmettre un message pour un tiers qui n'est pas radioamateur ?",
+       "answer_a": "En situation d'urgence ou pour les secours en cas de catastrophe",
+       "answer_b": "Chaque fois que le tiers en fait la demande",
+       "answer_c": "Lorsque le message est gratuit",
+       "answer_d": "Lorsque le message est transmis en Morse"
+      },
+      {
+       "number": "RE112",
+       "class": "HAREC",
+       "question": "Quel appareil la réglementation française impose-t-elle à toute station d'amateur ?",
+       "answer_a": "Un indicateur de puissance",
+       "answer_b": "Un ROS-mètre",
+       "answer_c": "Une charge non rayonnante",
+       "answer_d": "Un filtre secteur"
+      },
+      {
+       "number": "RE113",
+       "class": "HAREC",
+       "question": "Un amplificateur porte la puissance de $\\qty{5}{\\watt}$ à $\\qty{50}{\\watt}$. Quel est son gain ?",
+       "answer_a": "$\\num{10}$ $\\unit{\\dB}$",
+       "answer_b": "$\\num{20}$ $\\unit{\\dB}$",
+       "answer_c": "$\\num{45}$ $\\unit{\\dB}$",
+       "answer_d": "$\\num{3}$ $\\unit{\\dB}$"
+      },
+      {
+       "number": "RE114",
+       "class": "HAREC",
+       "question": "Quel filtre place-t-on à la sortie d'un émetteur d'ondes courtes pour affaiblir ses harmoniques ?",
+       "answer_a": "Un filtre passe-bas",
+       "answer_b": "Un filtre passe-haut",
+       "answer_c": "Un filtre coupe-bande accordé sur la fréquence d'émission",
+       "answer_d": "Un filtre secteur"
+      },
+      {
+       "number": "RE115",
+       "class": "HAREC",
+       "question": "Une antenne purement résistive de $\\qty{100}{\\ohm}$ est raccordée à un câble de $\\qty{50}{\\ohm}$. Que vaut le ROS ?",
+       "answer_a": "$\\num{2}$ environ",
+       "answer_b": "$\\num{0,5}$ environ",
+       "answer_c": "$\\num{1,5}$ environ",
+       "answer_d": "$\\num{4}$ environ"
+      },
+      {
+       "number": "RE116",
+       "class": "HAREC",
+       "question": "Un émetteur délivre $\\qty{50}{\\watt}$ à un câble long de $\\qty{20}{\\meter}$, dont l'affaiblissement est de $\\qty{15}{\\dB}$ pour $\\qty{100}{\\meter}$. Quelle puissance parvient à l'antenne ?",
+       "answer_a": "$\\num{25}$ $\\unit{\\watt}$",
+       "answer_b": "$\\num{35}$ $\\unit{\\watt}$",
+       "answer_c": "$\\num{47}$ $\\unit{\\watt}$",
+       "answer_d": "$\\num{12,5}$ $\\unit{\\watt}$"
+      },
+      {
+       "number": "RE117",
+       "class": "HAREC",
+       "question": "Quelle est la longueur totale d'un dipôle demi-onde en fil, taillé pour $\\qty{7,1}{\\mega\\hertz}$ ?",
+       "answer_a": "Environ $\\qty{20}{\\meter}$",
+       "answer_b": "Environ $\\qty{10}{\\meter}$",
+       "answer_c": "Environ $\\qty{40}{\\meter}$",
+       "answer_d": "Environ $\\qty{5}{\\meter}$"
+      },
+      {
+       "number": "RE118",
+       "class": "HAREC",
+       "question": "Dans une antenne Yagi, quel élément est relié à la ligne d'alimentation ?",
+       "answer_a": "Le radiateur",
+       "answer_b": "Le réflecteur",
+       "answer_c": "Le premier directeur",
+       "answer_d": "Le dernier directeur"
+      },
+      {
+       "number": "RE119",
+       "class": "HAREC",
+       "question": "Quel mot épelle-t-on « Mike Oscar Roméo Sierra Écho » ?",
+       "answer_a": "MORSE",
+       "answer_b": "NORSE",
+       "answer_c": "MORTE",
+       "answer_d": "MORUE"
+      },
+      {
+       "number": "RE120",
+       "class": "HAREC",
+       "question": "Quelle question pose-t-on avec le code « QRM? » ?",
+       "answer_a": "Êtes-vous brouillé ?",
+       "answer_b": "Êtes-vous troublé par des parasites ?",
+       "answer_c": "La force de mes signaux varie-t-elle ?",
+       "answer_d": "Êtes-vous occupé ?"
+      }
+     ]
+    },
+    {
+     "title": "Examen blanc TE1",
+     "questions": [
+      {
+       "number": "TE101",
+       "class": "HAREC",
+       "question": "Quelle région de l'ionosphère absorbe, de jour, les fréquences les plus basses des ondes courtes ?",
+       "answer_a": "La région D",
+       "answer_b": "La région E",
+       "answer_c": "La région F1",
+       "answer_d": "La région F2"
+      },
+      {
+       "number": "TE102",
+       "class": "HAREC",
+       "question": "Quelle longueur donne-t-on à un quart d'onde de câble coaxial, de coefficient de vélocité $\\num{0,66}$, à $\\qty{50}{\\mega\\hertz}$ ?",
+       "answer_a": "$\\num{0,99}$ $\\unit{\\meter}$",
+       "answer_b": "$\\num{1,50}$ $\\unit{\\meter}$",
+       "answer_c": "$\\num{1,98}$ $\\unit{\\meter}$",
+       "answer_d": "$\\num{2,27}$ $\\unit{\\meter}$"
+      },
+      {
+       "number": "TE103",
+       "class": "HAREC",
+       "question": "En espace libre, de combien augmente l'affaiblissement quand la distance est multipliée par quatre ?",
+       "answer_a": "$\\num{12}$ $\\unit{\\dB}$",
+       "answer_b": "$\\num{6}$ $\\unit{\\dB}$",
+       "answer_c": "$\\num{4}$ $\\unit{\\dB}$",
+       "answer_d": "$\\num{40}$ $\\unit{\\dB}$"
+      },
+      {
+       "number": "TE104",
+       "class": "HAREC",
+       "question": "Le primaire d'un transformateur compte 1000 spires et reçoit $\\qty{230}{\\volt}$. Quelle tension délivre à vide un secondaire de 60 spires ?",
+       "answer_a": "$\\num{13,8}$ $\\unit{\\volt}$",
+       "answer_b": "$\\num{3,8}$ $\\unit{\\volt}$",
+       "answer_c": "$\\num{23}$ $\\unit{\\volt}$",
+       "answer_d": "$\\num{60}$ $\\unit{\\volt}$"
+      },
+      {
+       "number": "TE105",
+       "class": "HAREC",
+       "question": "Un filtre passe-bas est formé d'une résistance de $\\qty{1}{\\kilo\\ohm}$ et d'un condensateur de $\\qty{100}{\\nano\\farad}$. Quelle est sa fréquence de coupure ?",
+       "answer_a": "Environ $\\qty{1,6}{\\kilo\\hertz}$",
+       "answer_b": "Environ $\\qty{10}{\\kilo\\hertz}$",
+       "answer_c": "Environ $\\qty{160}{\\hertz}$",
+       "answer_d": "Environ $\\qty{16}{\\kilo\\hertz}$"
+      },
+      {
+       "number": "TE106",
+       "class": "HAREC",
+       "question": "Une bobine de $\\qty{1}{\\micro\\henry}$ et un condensateur de $\\qty{25}{\\pico\\farad}$ forment un circuit résonant. Quelle est sa fréquence de résonance ?",
+       "answer_a": "Environ $\\qty{32}{\\mega\\hertz}$",
+       "answer_b": "Environ $\\qty{3,2}{\\mega\\hertz}$",
+       "answer_c": "Environ $\\qty{200}{\\mega\\hertz}$",
+       "answer_d": "Environ $\\qty{320}{\\mega\\hertz}$"
+      },
+      {
+       "number": "TE107",
+       "class": "HAREC",
+       "question": "Quelle puissance dissipe une résistance de $\\qty{60}{\\ohm}$ soumise à une tension continue de $\\qty{12}{\\volt}$ ?",
+       "answer_a": "$\\num{2,4}$ $\\unit{\\watt}$",
+       "answer_b": "$\\num{0,2}$ $\\unit{\\watt}$",
+       "answer_c": "$\\num{5}$ $\\unit{\\watt}$",
+       "answer_d": "$\\num{720}$ $\\unit{\\watt}$"
+      },
+      {
+       "number": "TE108",
+       "class": "HAREC",
+       "question": "Combien de temps une batterie de $\\qty{7}{\\ampere\\hour}$ peut-elle alimenter, en théorie, un récepteur qui consomme $\\qty{350}{\\milli\\ampere}$ ?",
+       "answer_a": "$\\num{20}$ $\\unit{\\hour}$",
+       "answer_b": "$\\num{2}$ $\\unit{\\hour}$",
+       "answer_c": "$\\num{2,45}$ $\\unit{\\hour}$",
+       "answer_d": "$\\num{50}$ $\\unit{\\hour}$"
+      },
+      {
+       "number": "TE109",
+       "class": "HAREC",
+       "question": "Un générateur a une tension à vide de $\\qty{9}{\\volt}$ et une résistance interne de $\\qty{1}{\\ohm}$. Quelle tension trouve-t-on aux bornes d'une charge de $\\qty{8}{\\ohm}$ ?",
+       "answer_a": "$\\num{8}$ $\\unit{\\volt}$",
+       "answer_b": "$\\num{9}$ $\\unit{\\volt}$",
+       "answer_c": "$\\num{7,2}$ $\\unit{\\volt}$",
+       "answer_d": "$\\num{1}$ $\\unit{\\volt}$"
+      },
+      {
+       "number": "TE110",
+       "class": "HAREC",
+       "question": "Sur le synoptique d'émetteur de la figure [ref:harec_x_synoptique], quel est le rôle de l'étage 7 ?",
+       "answer_a": "Affaiblir les harmoniques produites par l'amplificateur HF",
+       "answer_b": "Produire la porteuse",
+       "answer_c": "Imprimer le signal BF sur la porteuse",
+       "answer_d": "Amplifier le signal du microphone"
+      },
+      {
+       "number": "TE111",
+       "class": "HAREC",
+       "question": "Un récepteur superhétérodyne reçoit $\\qty{7,1}{\\mega\\hertz}$ avec une fréquence intermédiaire de $\\qty{9}{\\mega\\hertz}$. Quelle fréquence peut avoir son oscillateur local ?",
+       "answer_a": "$\\num{16,1}$ $\\unit{\\mega\\hertz}$",
+       "answer_b": "$\\num{9}$ $\\unit{\\mega\\hertz}$",
+       "answer_c": "$\\num{7,1}$ $\\unit{\\mega\\hertz}$",
+       "answer_d": "$\\num{25,1}$ $\\unit{\\mega\\hertz}$"
+      },
+      {
+       "number": "TE112",
+       "class": "HAREC",
+       "question": "Quelle est la réactance d'un condensateur de $\\qty{100}{\\pico\\farad}$ à $\\qty{3,2}{\\mega\\hertz}$ ?",
+       "answer_a": "Environ $\\qty{500}{\\ohm}$",
+       "answer_b": "Environ $\\qty{50}{\\ohm}$",
+       "answer_c": "Environ $\\qty{3100}{\\ohm}$",
+       "answer_d": "Environ $\\qty{5000}{\\ohm}$"
+      },
+      {
+       "number": "TE113",
+       "class": "HAREC",
+       "question": "Trois condensateurs de $\\qty{30}{\\nano\\farad}$ sont montés en série. Quelle est la capacité de l'ensemble ?",
+       "answer_a": "$\\num{10}$ $\\unit{\\nano\\farad}$",
+       "answer_b": "$\\num{30}$ $\\unit{\\nano\\farad}$",
+       "answer_c": "$\\num{90}$ $\\unit{\\nano\\farad}$",
+       "answer_d": "$\\num{270}$ $\\unit{\\nano\\farad}$"
+      },
+      {
+       "number": "TE114",
+       "class": "HAREC",
+       "question": "On alimente sous $\\qty{5}{\\volt}$ une diode électroluminescente dont la tension de seuil est de $\\qty{2}{\\volt}$. Quelle résistance placer en série pour un courant de $\\qty{20}{\\milli\\ampere}$ ?",
+       "answer_a": "$\\num{150}$ $\\unit{\\ohm}$",
+       "answer_b": "$\\num{250}$ $\\unit{\\ohm}$",
+       "answer_c": "$\\num{100}$ $\\unit{\\ohm}$",
+       "answer_d": "$\\num{350}$ $\\unit{\\ohm}$"
+      },
+      {
+       "number": "TE115",
+       "class": "HAREC",
+       "question": "Un transistor a un gain en courant $B = 100$. Son courant de base est de $\\qty{0,2}{\\milli\\ampere}$. Que vaut son courant de collecteur ?",
+       "answer_a": "$\\num{20}$ $\\unit{\\milli\\ampere}$",
+       "answer_b": "$\\num{2}$ $\\unit{\\milli\\ampere}$",
+       "answer_c": "$\\num{200}$ $\\unit{\\milli\\ampere}$",
+       "answer_d": "$\\num{0,002}$ $\\unit{\\milli\\ampere}$"
+      },
+      {
+       "number": "TE116",
+       "class": "HAREC",
+       "question": "Quel est le rôle de la commande automatique de gain (CAG) d'un récepteur ?",
+       "answer_a": "Garder un volume à peu près constant quand la force du signal varie",
+       "answer_b": "Garder l'oscillateur local sur sa fréquence",
+       "answer_c": "Couper le bruit lorsque aucun signal n'est reçu",
+       "answer_d": "Limiter la puissance de l'étage final"
+      },
+      {
+       "number": "TE117",
+       "class": "HAREC",
+       "question": "Une tension sinusoïdale a une valeur de crête de $\\qty{325}{\\volt}$. Quelle est sa valeur efficace ?",
+       "answer_a": "Environ $\\qty{230}{\\volt}$",
+       "answer_b": "Environ $\\qty{163}{\\volt}$",
+       "answer_c": "Environ $\\qty{460}{\\volt}$",
+       "answer_d": "Environ $\\qty{650}{\\volt}$"
+      },
+      {
+       "number": "TE118",
+       "class": "HAREC",
+       "question": "Sur un oscilloscope réglé à $\\qty{5}{\\micro\\second}$ par division, une période occupe quatre divisions. Quelle est la fréquence du signal ?",
+       "answer_a": "$\\num{50}$ $\\unit{\\kilo\\hertz}$",
+       "answer_b": "$\\num{200}$ $\\unit{\\kilo\\hertz}$",
+       "answer_c": "$\\num{20}$ $\\unit{\\kilo\\hertz}$",
+       "answer_d": "$\\num{5}$ $\\unit{\\kilo\\hertz}$"
+      },
+      {
+       "number": "TE119",
+       "class": "HAREC",
+       "question": "Deux résistances de $\\qty{100}{\\ohm}$ sont en parallèle, et l'ensemble est en série avec une résistance de $\\qty{50}{\\ohm}$. Quelle est la résistance totale ?",
+       "answer_a": "$\\num{100}$ $\\unit{\\ohm}$",
+       "answer_b": "$\\num{250}$ $\\unit{\\ohm}$",
+       "answer_c": "$\\num{40}$ $\\unit{\\ohm}$",
+       "answer_d": "$\\num{33}$ $\\unit{\\ohm}$"
+      },
+      {
+       "number": "TE120",
+       "class": "HAREC",
+       "question": "Les anneaux d'une résistance sont, dans l'ordre, jaune, violet, rouge et or. Quelle est sa valeur ?",
+       "answer_a": "$\\qty{4,7}{\\kilo\\ohm}$ à 5 % près",
+       "answer_b": "$\\qty{47}{\\kilo\\ohm}$ à 5 % près",
+       "answer_c": "$\\qty{4,7}{\\kilo\\ohm}$ à 10 % près",
+       "answer_d": "$\\qty{470}{\\ohm}$ à 10 % près"
+      }
+     ]
+    },
+    {
+     "title": "Examen blanc RE2",
+     "questions": [
+      {
+       "number": "RE201",
+       "class": "HAREC",
+       "question": "Quel chiffre porte un nouvel indicatif personnel délivré aujourd'hui en France continentale ?",
+       "answer_a": "Le 4",
+       "answer_b": "Le 0",
+       "answer_c": "Le 1",
+       "answer_d": "Le 7"
+      },
+      {
+       "number": "RE202",
+       "class": "HAREC",
+       "question": "Quel pays emploie le préfixe ON ?",
+       "answer_a": "La Belgique",
+       "answer_b": "Les Pays-Bas",
+       "answer_c": "La Norvège",
+       "answer_d": "L'Autriche"
+      },
+      {
+       "number": "RE203",
+       "class": "HAREC",
+       "question": "Que signifient les lettres /MM ajoutées à un indicatif ?",
+       "answer_a": "La station est mobile maritime, hors des eaux territoriales.",
+       "answer_b": "La station est mobile terrestre.",
+       "answer_c": "La station est portable, hors de l'adresse déclarée.",
+       "answer_d": "La station est exploitée par deux opérateurs."
+      },
+      {
+       "number": "RE204",
+       "class": "HAREC",
+       "question": "Un radioamateur d'un autre pays de l'Union européenne s'installe en France pour plus de trois mois. Par quelle lettre commence le suffixe de son indicatif français ?",
+       "answer_a": "V",
+       "answer_b": "W",
+       "answer_c": "K",
+       "answer_d": "Z"
+      },
+      {
+       "number": "RE205",
+       "class": "HAREC",
+       "question": "Quelle est la durée maximale de la suspension d'un indicatif prononcée comme sanction ?",
+       "answer_a": "Trois ans",
+       "answer_b": "Un an",
+       "answer_c": "Deux ans",
+       "answer_d": "Dix ans"
+      },
+      {
+       "number": "RE206",
+       "class": "HAREC",
+       "question": "Quel délai doit s'écouler avant de se représenter après un échec à l'examen ?",
+       "answer_a": "Deux mois",
+       "answer_b": "Quinze jours",
+       "answer_c": "Six mois",
+       "answer_d": "Un an"
+      },
+      {
+       "number": "RE207",
+       "class": "HAREC",
+       "question": "Deux signaux forts sont présents sur $\\num{144,300}$ et $\\qty{144,350}{\\mega\\hertz}$. Sur quelles fréquences tombent les produits d'intermodulation du troisième ordre les plus gênants ?",
+       "answer_a": "$\\num{144,250}$ et $\\qty{144,400}{\\mega\\hertz}$",
+       "answer_b": "$\\num{144,200}$ et $\\qty{144,450}{\\mega\\hertz}$",
+       "answer_c": "$\\num{144,325}$ et $\\qty{144,375}{\\mega\\hertz}$",
+       "answer_d": "$\\num{0,050}$ et $\\qty{288,650}{\\mega\\hertz}$"
+      },
+      {
+       "number": "RE208",
+       "class": "HAREC",
+       "question": "Quelle classe d'émission désigne la téléphonie en modulation de fréquence ?",
+       "answer_a": "F3E",
+       "answer_b": "A3E",
+       "answer_c": "G3E",
+       "answer_d": "F1B"
+      },
+      {
+       "number": "RE209",
+       "class": "HAREC",
+       "question": "Dans une classe d'émission, que décrit le deuxième caractère, le chiffre ?",
+       "answer_a": "La nature du signal qui module la porteuse",
+       "answer_b": "Le type de modulation de la porteuse",
+       "answer_c": "Le type d'information transmise",
+       "answer_d": "La largeur de bande nécessaire"
+      },
+      {
+       "number": "RE210",
+       "class": "HAREC",
+       "question": "Quelle puissance maximale est autorisée en France continentale dans la bande de $\\num{14000}$ à $\\qty{14350}{\\kilo\\hertz}$ ?",
+       "answer_a": "$\\qty{500}{\\watt}$ en crête, à la sortie de l'émetteur",
+       "answer_b": "$\\qty{250}{\\watt}$ en crête, à la sortie de l'émetteur",
+       "answer_c": "$\\qty{120}{\\watt}$ en crête, à la sortie de l'émetteur",
+       "answer_d": "$\\qty{500}{\\watt}$ en puissance rayonnée (PIRE)"
+      },
+      {
+       "number": "RE211",
+       "class": "HAREC",
+       "question": "Que prévoit la réglementation sur le codage des transmissions entre stations d'amateur ?",
+       "answer_a": "Il est interdit de coder pour obscurcir le sens du message.",
+       "answer_b": "Tout codage est interdit, y compris le Morse.",
+       "answer_c": "Le codage est libre, quel qu'il soit.",
+       "answer_d": "Le chiffrement est permis si les deux stations ont la même clé."
+      },
+      {
+       "number": "RE212",
+       "class": "HAREC",
+       "question": "Une station fixe a un émetteur de $\\qty{20}{\\watt}$, un câble qui perd $\\qty{3}{\\dB}$ et une antenne de $\\qty{0}{\\dBd}$. Quelle est sa PAR, et que faut-il en faire ?",
+       "answer_a": "$\\qty{10}{\\watt}$ : la station est déclarée à l'ANFR dans les deux mois.",
+       "answer_b": "$\\qty{10}{\\watt}$ : aucune déclaration n'est nécessaire.",
+       "answer_c": "$\\qty{40}{\\watt}$ : la station est déclarée à l'ANFR dans les deux mois.",
+       "answer_d": "$\\qty{17}{\\watt}$ : aucune déclaration n'est nécessaire."
+      },
+      {
+       "number": "RE213",
+       "class": "HAREC",
+       "question": "À quel rapport de puissance correspond un gain de $\\qty{23}{\\dB}$ ?",
+       "answer_a": "$\\num{200}$ environ",
+       "answer_b": "$\\num{23}$ environ",
+       "answer_c": "$\\num{60}$ environ",
+       "answer_d": "$\\num{2000}$ environ"
+      },
+      {
+       "number": "RE214",
+       "class": "HAREC",
+       "question": "À quelle gamme appartient la fréquence $\\qty{145}{\\mega\\hertz}$ ?",
+       "answer_a": "VHF, ondes métriques",
+       "answer_b": "HF, ondes décamétriques",
+       "answer_c": "UHF, ondes décimétriques",
+       "answer_d": "SHF, ondes centimétriques"
+      },
+      {
+       "number": "RE215",
+       "class": "HAREC",
+       "question": "On mesure une puissance directe de $\\qty{100}{\\watt}$ et une puissance réfléchie de $\\qty{4}{\\watt}$. Que vaut le ROS ?",
+       "answer_a": "$\\num{1,5}$ environ",
+       "answer_b": "$\\num{1,04}$ environ",
+       "answer_c": "$\\num{5}$ environ",
+       "answer_d": "$\\num{25}$ environ"
+      },
+      {
+       "number": "RE216",
+       "class": "HAREC",
+       "question": "Quelle doit être l'impédance caractéristique d'une ligne quart d'onde qui adapte une antenne de $\\qty{200}{\\ohm}$ à un câble de $\\qty{50}{\\ohm}$ ?",
+       "answer_a": "$\\num{100}$ $\\unit{\\ohm}$",
+       "answer_b": "$\\num{125}$ $\\unit{\\ohm}$",
+       "answer_c": "$\\num{150}$ $\\unit{\\ohm}$",
+       "answer_d": "$\\num{250}$ $\\unit{\\ohm}$"
+      },
+      {
+       "number": "RE217",
+       "class": "HAREC",
+       "question": "Une antenne de $\\qty{10}{\\dBi}$ reçoit $\\qty{100}{\\watt}$. Quelle est la PIRE ?",
+       "answer_a": "$\\num{1000}$ $\\unit{\\watt}$",
+       "answer_b": "$\\num{1640}$ $\\unit{\\watt}$",
+       "answer_c": "$\\num{610}$ $\\unit{\\watt}$",
+       "answer_d": "$\\num{110}$ $\\unit{\\watt}$"
+      },
+      {
+       "number": "RE218",
+       "class": "HAREC",
+       "question": "Quelle est l'impédance d'une antenne ground-plane dont les radians sont horizontaux ?",
+       "answer_a": "Environ $\\qty{37}{\\ohm}$",
+       "answer_b": "Environ $\\qty{75}{\\ohm}$",
+       "answer_c": "Environ $\\qty{300}{\\ohm}$",
+       "answer_d": "Environ $\\qty{2500}{\\ohm}$"
+      },
+      {
+       "number": "RE219",
+       "class": "HAREC",
+       "question": "Comment épelle-t-on le mot QUAI ?",
+       "answer_a": "Québec Uniform Alfa India",
+       "answer_b": "Québec Union Alfa Italie",
+       "answer_c": "Quintal Uniform Alfa India",
+       "answer_d": "Québec Uniform Anatole India"
+      },
+      {
+       "number": "RE220",
+       "class": "HAREC",
+       "question": "Par quel code demande-t-on à un correspondant de diminuer sa puissance d'émission ?",
+       "answer_a": "QRP",
+       "answer_b": "QRO",
+       "answer_c": "QRT",
+       "answer_d": "QRX"
+      }
+     ]
+    },
+    {
+     "title": "Examen blanc TE2",
+     "questions": [
+      {
+       "number": "TE201",
+       "class": "HAREC",
+       "question": "La fréquence critique de la région F2 est de $\\qty{6}{\\mega\\hertz}$. Quelle est la MUF pour un angle de rayonnement de $\\qty{45}{\\degree}$ ?",
+       "answer_a": "Environ $\\qty{8,5}{\\mega\\hertz}$",
+       "answer_b": "Environ $\\qty{4,2}{\\mega\\hertz}$",
+       "answer_c": "Environ $\\qty{6}{\\mega\\hertz}$",
+       "answer_d": "Environ $\\qty{12}{\\mega\\hertz}$"
+      },
+      {
+       "number": "TE202",
+       "class": "HAREC",
+       "question": "Qu'appelle-t-on zone de silence ?",
+       "answer_a": "La zone trop éloignée pour l'onde de sol et trop proche pour l'onde d'espace",
+       "answer_b": "La zone où l'émission radio est interdite",
+       "answer_c": "La zone située au-delà du premier saut",
+       "answer_d": "La zone d'ombre située derrière une antenne directive"
+      },
+      {
+       "number": "TE203",
+       "class": "HAREC",
+       "question": "Que trouve-t-on aux extrémités d'un dipôle demi-onde à la résonance ?",
+       "answer_a": "Un courant nul et une tension maximale",
+       "answer_b": "Un courant maximal et une tension nulle",
+       "answer_c": "Un courant et une tension maximaux",
+       "answer_d": "Un courant et une tension nuls"
+      },
+      {
+       "number": "TE204",
+       "class": "HAREC",
+       "question": "Un amplificateur opérationnel est monté en inverseur, avec une résistance d'entrée de $\\qty{1}{\\kilo\\ohm}$ et une résistance de contre-réaction de $\\qty{22}{\\kilo\\ohm}$. Quelle est la tension de sortie pour $\\qty{+10}{\\milli\\volt}$ à l'entrée ?",
+       "answer_a": "$\\num{-220}$ $\\unit{\\milli\\volt}$",
+       "answer_b": "$\\num{+220}$ $\\unit{\\milli\\volt}$",
+       "answer_c": "$\\num{+230}$ $\\unit{\\milli\\volt}$",
+       "answer_d": "$\\num{-22}$ $\\unit{\\milli\\volt}$"
+      },
+      {
+       "number": "TE205",
+       "class": "HAREC",
+       "question": "Un circuit accordé sur $\\qty{14}{\\mega\\hertz}$ a une bande passante de $\\qty{280}{\\kilo\\hertz}$. Quel est son facteur de qualité ?",
+       "answer_a": "$\\num{50}$ environ",
+       "answer_b": "$\\num{5}$ environ",
+       "answer_c": "$\\num{20}$ environ",
+       "answer_d": "$\\num{392}$ environ"
+      },
+      {
+       "number": "TE206",
+       "class": "HAREC",
+       "question": "Quel rapport de spires doit avoir un transformateur qui adapte $\\qty{200}{\\ohm}$ à $\\qty{50}{\\ohm}$ ?",
+       "answer_a": "2 pour 1",
+       "answer_b": "4 pour 1",
+       "answer_c": "8 pour 1",
+       "answer_d": "16 pour 1"
+      },
+      {
+       "number": "TE207",
+       "class": "HAREC",
+       "question": "Un émetteur consomme $\\qty{20}{\\ampere}$ sous $\\qty{13,8}{\\volt}$ et délivre $\\qty{110}{\\watt}$. Quelle puissance dissipe-t-il en chaleur ?",
+       "answer_a": "$\\num{166}$ $\\unit{\\watt}$",
+       "answer_b": "$\\num{276}$ $\\unit{\\watt}$",
+       "answer_c": "$\\num{386}$ $\\unit{\\watt}$",
+       "answer_d": "$\\num{40}$ $\\unit{\\watt}$"
+      },
+      {
+       "number": "TE208",
+       "class": "HAREC",
+       "question": "Un cordon d'alimentation a une résistance totale de $\\qty{50}{\\milli\\ohm}$. Quelle tension y perd-on quand il est parcouru par $\\qty{20}{\\ampere}$ ?",
+       "answer_a": "$\\num{1}$ $\\unit{\\volt}$",
+       "answer_b": "$\\num{0,1}$ $\\unit{\\volt}$",
+       "answer_c": "$\\num{2,5}$ $\\unit{\\volt}$",
+       "answer_d": "$\\num{0,4}$ $\\unit{\\volt}$"
+      },
+      {
+       "number": "TE209",
+       "class": "HAREC",
+       "question": "Un courant de $\\qty{2}{\\ampere}$ circule pendant 30 minutes. Quelle quantité d'électricité a-t-il transportée ?",
+       "answer_a": "$\\qty{1}{\\ampere\\hour}$, soit $\\qty{3600}{\\coulomb}$",
+       "answer_b": "$\\qty{1}{\\ampere\\hour}$, soit $\\qty{60}{\\coulomb}$",
+       "answer_c": "$\\qty{4}{\\ampere\\hour}$, soit $\\qty{14400}{\\coulomb}$",
+       "answer_d": "$\\qty{60}{\\ampere\\hour}$, soit $\\qty{3600}{\\coulomb}$"
+      },
+      {
+       "number": "TE210",
+       "class": "HAREC",
+       "question": "Le récepteur de la figure [ref:harec_x_superheterodyne] est accordé sur $\\qty{7,000}{\\mega\\hertz}$. Quelle est sa fréquence image ?",
+       "answer_a": "$\\num{7,910}$ $\\unit{\\mega\\hertz}$",
+       "answer_b": "$\\num{7,455}$ $\\unit{\\mega\\hertz}$",
+       "answer_c": "$\\num{6,090}$ $\\unit{\\mega\\hertz}$",
+       "answer_d": "$\\num{6,545}$ $\\unit{\\mega\\hertz}$"
+      },
+      {
+       "number": "TE211",
+       "class": "HAREC",
+       "question": "Un oscillateur de $\\qty{24}{\\mega\\hertz}$ est suivi d'un doubleur, puis d'un tripleur. Quelle fréquence obtient-on ?",
+       "answer_a": "$\\num{144}$ $\\unit{\\mega\\hertz}$",
+       "answer_b": "$\\num{120}$ $\\unit{\\mega\\hertz}$",
+       "answer_c": "$\\num{72}$ $\\unit{\\mega\\hertz}$",
+       "answer_d": "$\\num{48}$ $\\unit{\\mega\\hertz}$"
+      },
+      {
+       "number": "TE212",
+       "class": "HAREC",
+       "question": "Quelle est la réactance d'une bobine de $\\qty{10}{\\micro\\henry}$ à $\\qty{16}{\\mega\\hertz}$ ?",
+       "answer_a": "Environ $\\qty{1}{\\kilo\\ohm}$",
+       "answer_b": "Environ $\\qty{160}{\\ohm}$",
+       "answer_c": "Environ $\\qty{100}{\\ohm}$",
+       "answer_d": "Environ $\\qty{10}{\\kilo\\ohm}$"
+      },
+      {
+       "number": "TE213",
+       "class": "HAREC",
+       "question": "Quelle est la constante de temps d'une résistance de $\\qty{10}{\\kilo\\ohm}$ et d'un condensateur de $\\qty{100}{\\micro\\farad}$ ?",
+       "answer_a": "$\\num{1}$ $\\unit{\\second}$",
+       "answer_b": "$\\num{0,1}$ $\\unit{\\second}$",
+       "answer_c": "$\\num{10}$ $\\unit{\\second}$",
+       "answer_d": "$\\num{1}$ $\\unit{\\milli\\second}$"
+      },
+      {
+       "number": "TE214",
+       "class": "HAREC",
+       "question": "Quelle classe d'amplification ne convient pas à un signal BLU ?",
+       "answer_a": "La classe C",
+       "answer_b": "La classe A",
+       "answer_c": "La classe AB",
+       "answer_d": "La classe B en push-pull"
+      },
+      {
+       "number": "TE215",
+       "class": "HAREC",
+       "question": "Quel montage à transistor a une impédance d'entrée élevée, une impédance de sortie faible et un gain en tension voisin de 1 ?",
+       "answer_a": "Le collecteur commun",
+       "answer_b": "L'émetteur commun",
+       "answer_c": "La base commune",
+       "answer_d": "Le push-pull de classe C"
+      },
+      {
+       "number": "TE216",
+       "class": "HAREC",
+       "question": "De quoi a besoin le détecteur de produit d'un récepteur BLU ?",
+       "answer_a": "D'un oscillateur (BFO) qui remplace la porteuse supprimée",
+       "answer_b": "D'un limiteur d'amplitude",
+       "answer_c": "D'un discriminateur de Foster-Seeley",
+       "answer_d": "D'une simple diode suivie d'un condensateur"
+      },
+      {
+       "number": "TE217",
+       "class": "HAREC",
+       "question": "Une résistance de $\\qty{30}{\\ohm}$ est en série avec une réactance inductive de $\\qty{40}{\\ohm}$. Quelle est l'impédance de l'ensemble ?",
+       "answer_a": "$\\num{50}$ $\\unit{\\ohm}$",
+       "answer_b": "$\\num{70}$ $\\unit{\\ohm}$",
+       "answer_c": "$\\num{10}$ $\\unit{\\ohm}$",
+       "answer_d": "$\\num{35}$ $\\unit{\\ohm}$"
+      },
+      {
+       "number": "TE218",
+       "class": "HAREC",
+       "question": "Une tension sinusoïdale de $\\qty{100}{\\volt}$ en valeur de crête est appliquée à une résistance de $\\qty{50}{\\ohm}$. Quelle puissance y est dissipée ?",
+       "answer_a": "$\\num{100}$ $\\unit{\\watt}$",
+       "answer_b": "$\\num{200}$ $\\unit{\\watt}$",
+       "answer_c": "$\\num{50}$ $\\unit{\\watt}$",
+       "answer_d": "$\\num{141}$ $\\unit{\\watt}$"
+      },
+      {
+       "number": "TE219",
+       "class": "HAREC",
+       "question": "Deux résistances en série, $R_1 = \\qty{1}{\\kilo\\ohm}$ et $R_2 = \\qty{3}{\\kilo\\ohm}$, sont alimentées sous $\\qty{12}{\\volt}$. Quelle tension mesure-t-on aux bornes de $R_2$ ?",
+       "answer_a": "$\\num{9}$ $\\unit{\\volt}$",
+       "answer_b": "$\\num{3}$ $\\unit{\\volt}$",
+       "answer_c": "$\\num{4}$ $\\unit{\\volt}$",
+       "answer_d": "$\\num{8}$ $\\unit{\\volt}$"
+      },
+      {
+       "number": "TE220",
+       "class": "HAREC",
+       "question": "Quels sont les trois premiers anneaux d'une résistance de $\\qty{220}{\\ohm}$ ?",
+       "answer_a": "Rouge, rouge, marron",
+       "answer_b": "Rouge, rouge, rouge",
+       "answer_c": "Rouge, rouge, noir",
+       "answer_d": "Rouge, noir, marron"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
